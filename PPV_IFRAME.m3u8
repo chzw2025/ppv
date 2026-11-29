@@ -1,20 +1,10 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg" group-title="American Football",NFL Network
 https://abc.com/stream?uri=nfl-network
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/6aa4e2150b402ced094e1d7088444055-thumbnail.jpg" group-title="American Football",[11-29 04:00] South Carolina Gamecocks at Clemson Tigers
-https://abc.com/stream?uri=cfb/2026-11-28/sc-clem
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/a21fd08169ad357bada2af18982fd9b9-thumbnail.jpg" group-title="American Football",[11-29 04:30] Georgia Tech Yellow Jackets at Georgia Bulldogs
-https://abc.com/stream?uri=cfb/2026-11-28/gt-uga
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/e538a87d708b9da344bfd5baadf03781-thumbnail.jpg" group-title="American Football",[11-29 04:30] USC Trojans at UCLA Bruins
-https://abc.com/stream?uri=cfb/2026-11-28/usc-ucla
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/b999a9fdcb4b23c1753cce02b0450598-thumbnail.jpg" group-title="American Football",[11-29 04:30] Cincinnati Bearcats at BYU Cougars
-https://abc.com/stream?uri=cfb/2026-11-28/cin-byu
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/0b16522b909728d85f806883216e14f8-thumbnail.jpg" group-title="American Football",[11-29 04:30] Duke Blue Devils at Wake Forest Demon Deacons
-https://abc.com/stream?uri=cfb/2026-11-28/duke-wake
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/01973a65a21c5d45fcb8ec6ee92adc08-thumbnail.jpg" group-title="American Football",[11-29 05:15] Oklahoma Sooners at Missouri Tigers
-https://abc.com/stream?uri=cfb/2026-11-28/ou-miz
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/85d06488c23a32026c78ae48a40c0f13-thumbnail.jpg" group-title="American Football",[11-29 07:00] Boise State Broncos at Colorado State Rams
 https://abc.com/stream?uri=cfb/2026-11-28/bois-csu
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/06389693858d474c88da69f17bf0fd24-thumbnail.jpg" group-title="American Football",[11-29 07:30] San Diego State Aztecs at Washington State Cougars
+https://abc.com/stream?uri=cfb/2026-11-28/sdsu-wsu
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5b4727e34e341966427f63cc88dc35a8-thumbnail.jpg" group-title="American Football",[11-29 08:00] Purdue Boilermakers at Indiana Hoosiers
 https://abc.com/stream?uri=cfb/2026-11-28/pur-iu
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/10423b41f5e21860a7f38e8116ecfa11-thumbnail.jpg" group-title="American Football",[11-29 08:00] Tennessee Volunteers at Vanderbilt Commodores
@@ -51,10 +41,6 @@ https://abc.com/stream?uri=nfl/2026-11-29/lv-cle
 https://abc.com/stream?uri=nfl/2026-11-30/car-tb
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/514cf8272ec290889a5ce6fd299fb9c8-thumbnail.jpg" group-title="Australian Football",[01-01 07:59] Fox Footy
 https://abc.com/stream?uri=247-fox-footy
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5f2c06328219573a23651b2455d92a29-thumbnail.jpg" group-title="Basketball",[11-29 06:00] Orlando Magic vs. Washington Wizards
-https://abc.com/stream?uri=nba/2026-11-28/orl-wsh
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/e704c7a5fdbae6d9044284398d635bf9-thumbnail.jpg" group-title="Basketball",[11-29 07:00] Brooklyn Nets vs. Charlotte Hornets
-https://abc.com/stream?uri=nba/2026-11-28/bkn-cha
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/60612847b66b8b639e7d61e1371140bf-thumbnail.jpg" group-title="Basketball",[11-29 09:00] Indiana Pacers vs. Chicago Bulls
 https://abc.com/stream?uri=nba/2026-11-28/ind-chi
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5123de18068cf2a9ecddf921f534aa54-thumbnail.jpg" group-title="Basketball",[11-29 09:00] Oklahoma City Thunder vs. Milwaukee Bucks
@@ -81,30 +67,14 @@ https://abc.com/stream?uri=nba/2026-11-29/no-por
 https://abc.com/stream?uri=nba/2026-11-29/lac-gs
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/0713a76772e7a8f47e31133b1ece30d4-thumbnail.jpg" group-title="Basketball",[11-30 10:00] Minnesota Timberwolves vs. Sacramento Kings
 https://abc.com/stream?uri=nba/2026-11-29/min-sac
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/b6f09a7b0c2400a1211145b2fa1a41ad-thumbnail.jpg" group-title="Combat Sports",[11-29 02:00] Agit Kabayel vs. Nelson Hysa
-https://abc.com/stream?uri=agit-kabayel-vs-nelson-hysa-33084
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/2e3cba2a94ae6af4b958675e73fe91e9-thumbnail.jpg" group-title="Cricket",[01-01 07:00] Willow
 https://abc.com/stream?uri=247-willow
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5dfe2fc8e56d59add47afb0f6e996e55-thumbnail.jpg" group-title="Cricket",[01-01 07:00] Fox Cricket
 https://abc.com/stream?uri=247-fox-cricket
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/aaceb79bab84f3b63d778d5ec12c796b-thumbnail.jpg" group-title="Darts",[11-29 03:00] Players Championship Finals | Day 2 Session 2
-https://abc.com/stream?uri=players-championship-finals--day-2-session-2-33043
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/aaceb79bab84f3b63d778d5ec12c796b-thumbnail.jpg" group-title="Darts",[11-29 21:00] Players Championship Finals | Day 3 Session 1
 https://abc.com/stream?uri=players-championship-finals--day-3-session-1-33045
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/aaceb79bab84f3b63d778d5ec12c796b-thumbnail.jpg" group-title="Darts",[11-30 03:00] Players Championship Finals | Day 3 Session 2
 https://abc.com/stream?uri=players-championship-finals--day-3-session-2-33047
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/64df67d1f17179875dbf4299cf9cb4b0-thumbnail.jpg" group-title="Football",[11-29 03:30] Houston Dynamo FC vs. San Jose Earthquakes
-https://abc.com/stream?uri=mls/2026-11-28/hou-sj
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/91e08dbfd074134b3189c8a6a20fd244-thumbnail.jpg" group-title="Football",[11-29 03:45] Inter Milan vs. Genoa
-https://abc.com/stream?uri=seriea/2026-11-28/int-gen
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/f95a111da4b9c7a3a69ff9f47462a984-thumbnail.jpg" group-title="Football",[11-29 04:00] Real Madrid vs. Alavés
-https://abc.com/stream?uri=laliga/2026-11-28/rma-ala
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/501080b1c9bbc15d7bd6a58de11fddc8-thumbnail.jpg" group-title="Football",[11-29 04:00] SC Cambuur vs. Sparta Rotterdam
-https://abc.com/stream?uri=eredivisie/2026-11-28/cam-spa
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/baf89588caf7e93982e9967994b533d7-thumbnail.jpg" group-title="Football",[11-29 05:30] Philadelphia Union vs. New England Revolution
-https://abc.com/stream?uri=mls/2026-11-28/phi-ne
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/470d28bd0205de1acca93c762ee0d4a8-thumbnail.jpg" group-title="Football",[11-29 07:30] FC Cincinnati vs. Nashville SC
-https://abc.com/stream?uri=mls/2026-11-28/cin-nsh
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/18dbadd6d24f234aa7669956eab5b8cf-thumbnail.jpg" group-title="Football",[11-29 09:30] LAFC vs. St. Louis CITY SC
 https://abc.com/stream?uri=mls/2026-11-28/lafc-stl
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/83ed8c86f4ca7208b957d250cb948369-thumbnail.jpg" group-title="Football",[11-29 11:30] Portland Timbers vs. FC Dallas
@@ -169,10 +139,6 @@ https://abc.com/stream?uri=seriea/2026-11-30/cag-mil
 https://abc.com/stream?uri=laliga/2026-11-30/esp-get
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg" group-title="Ice Hockey",NHL Network
 https://abc.com/stream?uri=nhl-network-29780
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/40e55521805071625a77b122b26292d8-thumbnail.jpg" group-title="Ice Hockey",[11-29 05:00] Montreal Canadiens vs. Vegas Golden Knights
-https://abc.com/stream?uri=nhl/2026-11-28/mtl-vgk
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/645ee456ed6ec65dcadd792b6662579c-thumbnail.jpg" group-title="Ice Hockey",[11-29 07:00] Tampa Bay Lightning vs. Florida Panthers
-https://abc.com/stream?uri=nhl/2026-11-28/tb-fla
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/61c2aa1e2b2c6867d4482dd75d254e28-thumbnail.jpg" group-title="Ice Hockey",[11-29 08:00] Nashville Predators vs. Detroit Red Wings
 https://abc.com/stream?uri=nhl/2026-11-28/nsh-det
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/1a928ecf0c569752a982288aa00a84c7-thumbnail.jpg" group-title="Ice Hockey",[11-29 08:00] Winnipeg Jets vs. New Jersey Devils
@@ -203,6 +169,8 @@ https://abc.com/stream?uri=f1/2026/qatar/race
 https://abc.com/stream?uri=247-fox-league
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/cdab425a6142f35617238cfe7a753d18-thumbnail.jpg" group-title="Tennis",[01-01 08:01] Tennis Channel
 https://abc.com/stream?uri=tennis-channel
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/98f83fafc8f8165ae196ebe6e614ebcf-thumbnail.jpg" group-title="Wrestling",[11-29 07:00] WWE Survivor Series: WarGames
+https://abc.com/stream?uri=wwe-survivor-series-wargames-33085
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/6e29b1bb679dd5133c85bbaadc2c4b13-thumbnail.jpg" group-title="Wrestling",[11-29 09:00] AEW Saturday Night Collision
 https://abc.com/stream?uri=aew/2026-11-28
 #EXTINF:-1 tvg-logo="https://thumbs.poocloud.in/southpark/preview.jpg" group-title="24/7 Streams",24/7 South Park
