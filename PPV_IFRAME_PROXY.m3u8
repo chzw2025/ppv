@@ -95,12 +95,6 @@ https://abc.com/stream2?uri=nba/2026-12-01/min-por
 https://abc.com/stream2?uri=247-willow
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5dfe2fc8e56d59add47afb0f6e996e55-thumbnail.jpg" group-title="Cricket",[01-01 07:00] Fox Cricket
 https://abc.com/stream2?uri=247-fox-cricket
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/d82e4fbb8144264f2e594561c160ab5a-thumbnail.jpg" group-title="Football",[12-01 01:30] Lecce vs. Atalanta
-https://abc.com/stream2?uri=seriea/2026-11-30/lec-ata
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/735b4ac3c0ad525e27ad794bdbf4a090-thumbnail.jpg" group-title="Football",[12-01 03:45] Cagliari vs. AC Milan
-https://abc.com/stream2?uri=seriea/2026-11-30/cag-mil
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/a22f135898bdb59ff43fd1966f745ba1-thumbnail.jpg" group-title="Football",[12-01 04:00] Espanyol vs. Getafe
-https://abc.com/stream2?uri=laliga/2026-11-30/esp-get
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/0aeacbf2c72e7bdbef40699d2baffac1-thumbnail.jpg" group-title="Football",[12-02 04:00] Coventry City vs. Ipswich Town
 https://abc.com/stream2?uri=pl/2026-12-01/cov-ips
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/1a290c2123db8e54f18bfd0579fee777-thumbnail.jpg" group-title="Football",[12-03 02:00] Real Sociedad vs. Real Madrid
@@ -249,8 +243,6 @@ https://abc.com/stream2?uri=seriea/2026-12-07/fio-cag
 https://abc.com/stream2?uri=laliga/2026-12-07/sev-mcf
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg" group-title="Ice Hockey",NHL Network
 https://abc.com/stream2?uri=nhl-network-29780
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/0c5ee16141d4191481c0be4d09f9f011-thumbnail.jpg" group-title="Ice Hockey",[12-01 02:00] Ottawa Senators vs. Nashville Predators
-https://abc.com/stream2?uri=nhl/2026-11-30/ott-nsh
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/40e2ec2a8323dc09937350322ae0a0f7-thumbnail.jpg" group-title="Ice Hockey",[12-01 08:00] Carolina Hurricanes vs. New York Rangers
 https://abc.com/stream2?uri=nhl/2026-11-30/car-nyr
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/651f94c3870052c609f5f4151f87c1ee-thumbnail.jpg" group-title="Ice Hockey",[12-01 08:00] Columbus Blue Jackets vs. Pittsburgh Penguins
