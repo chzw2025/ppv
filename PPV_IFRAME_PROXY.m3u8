@@ -39,10 +39,6 @@ https://abc.com/stream2?uri=nfl/2026-12-06/hou-pit
 https://abc.com/stream2?uri=nfl/2026-12-07/dal-sea
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/514cf8272ec290889a5ce6fd299fb9c8-thumbnail.jpg" group-title="Australian Football",[01-01 07:59] Fox Footy
 https://abc.com/stream2?uri=247-fox-footy
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/2d8e89d410c38f7cb62e249bd1e3e488-thumbnail.jpg" group-title="Basketball",[12-04 14:30] New Zealand Breakers vs. Melbourne United
-https://abc.com/stream2?uri=nbl/2026-12-04/nzl-mel
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/158910895bad35a6626182e0ab01d626-thumbnail.jpg" group-title="Basketball",[12-04 16:30] Illawarra Hawks vs. Sydney Kings
-https://abc.com/stream2?uri=nbl/2026-12-04/hwk-syd
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/0484991b4fa2b00731d0902286b236a1-thumbnail.jpg" group-title="Basketball",[12-05 08:00] Philadelphia 76ers vs. Atlanta Hawks
 https://abc.com/stream2?uri=nba/2026-12-04/phi-atl
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/622628e264c593fece5afb3e417035c9-thumbnail.jpg" group-title="Basketball",[12-05 08:00] UConn Huskies at Illinois Fighting Illini
@@ -215,6 +211,12 @@ https://abc.com/stream2?uri=nhl/2026-12-04/buf-van
 https://abc.com/stream2?uri=nhl/2026-12-04/sea-ana
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/b34215465588fabefc5ed64051b4f8fc-thumbnail.jpg" group-title="Miscellaneous",[01-01 07:00] Kill Tony LIVE New Year's Eve 2026
 https://abc.com/stream2?uri=kill-tony-live-new-years-eve-2026-33049
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/2a02d4884eb36e35a467275cf5a542b0-thumbnail.jpg" group-title="Motorsports",[12-05 18:30] Abu Dhabi Grand Prix - Practice 3
+https://abc.com/stream2?uri=f1/2026/united-arab-emirates/fp3
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/b7a0d5b7555c4e41536793ebce3150af-thumbnail.jpg" group-title="Motorsports",[12-05 22:00] Abu Dhabi Grand Prix - Qualifying
+https://abc.com/stream2?uri=f1/2026/united-arab-emirates/qualifying
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/e975cefdb37f3bde150f03d2b195e7c3-thumbnail.jpg" group-title="Motorsports",[12-06 21:00] Abu Dhabi Grand Prix - Race
+https://abc.com/stream2?uri=f1/2026/united-arab-emirates/race
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5ec4933f4ae6363e151dfe5c75ad24e3-thumbnail.jpg" group-title="Rugby",[01-01 07:59] Fox League
 https://abc.com/stream2?uri=247-fox-league
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/cdab425a6142f35617238cfe7a753d18-thumbnail.jpg" group-title="Tennis",[01-01 08:01] Tennis Channel
