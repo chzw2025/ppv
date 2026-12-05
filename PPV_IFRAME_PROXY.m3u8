@@ -83,18 +83,6 @@ https://abc.com/stream2?uri=cbb/2026-12-05/gonz-ucla
 https://abc.com/stream2?uri=247-willow
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5dfe2fc8e56d59add47afb0f6e996e55-thumbnail.jpg" group-title="Cricket",[01-01 07:00] Fox Cricket
 https://abc.com/stream2?uri=247-fox-cricket
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/e200ce2632a70f28e02ca98d468c4062-thumbnail.jpg" group-title="Football",[12-05 03:00] Telstar vs. FC Groningen
-https://abc.com/stream2?uri=eredivisie/2026-12-04/tel-gro
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/9f124c562a57940ddbdaf8e0196b6cde-thumbnail.jpg" group-title="Football",[12-05 03:00] Vitesse vs. VVV-Venlo
-https://abc.com/stream2?uri=keuken-kampioen-divisie/2026-12-04/vit-vvv
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/2053ea9d677bb58d8cc6b417962ba103-thumbnail.jpg" group-title="Football",[12-05 03:30] Bayern Munich vs. SC Paderborn 07
-https://abc.com/stream2?uri=bundesliga/2026-12-04/bay-scp
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/bedf7631f51f3562da6653e22d54fed3-thumbnail.jpg" group-title="Football",[12-05 03:45] Bologna vs. AS Roma
-https://abc.com/stream2?uri=seriea/2026-12-04/bol-roma
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/3aa480b33d8995092bb6142833b67a16-thumbnail.jpg" group-title="Football",[12-05 03:45] Toulouse vs. Paris Saint-Germain
-https://abc.com/stream2?uri=ligue1/2026-12-04/tou-psg
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/e812cf2fbdd1cdde74250678001dc7a7-thumbnail.jpg" group-title="Football",[12-05 04:00] Alavés vs. Espanyol
-https://abc.com/stream2?uri=laliga/2026-12-04/ala-esp
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/84c9da9953e0f36486ca09573b558b21-thumbnail.jpg" group-title="Football",[12-05 20:30] Chelsea vs. Liverpool
 https://abc.com/stream2?uri=pl/2026-12-05/che-liv
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/f8e5690ee34e02ee9edfb59b95eb4efe-thumbnail.jpg" group-title="Football",[12-05 21:00] Racing Santander vs. Deportivo
