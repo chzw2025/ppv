@@ -1,10 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg" group-title="American Football",NFL Network
 https://taifood-blog.asia/embed/nfl-network
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/3b29be5ad4ce4eb29e546f13a3b6347b-thumbnail.jpg" group-title="American Football",[12-05 09:00] Texas Tech Red Raiders at Utah Utes
-https://taifood-blog.asia/embed/cfb/2026-12-04/ttu-utah
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/1ec5880baade157cb28df3f340797d7f-thumbnail.jpg" group-title="American Football",[12-05 09:00] San Diego State Aztecs at Boise State Broncos
-https://taifood-blog.asia/embed/cfb/2026-12-05/sdsu-bois
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/55b7ff1057d44307954bc79485f80571-thumbnail.jpg" group-title="American Football",[12-06 01:00] Wake Forest Demon Deacons at Miami Hurricanes
 https://taifood-blog.asia/embed/cfb/2026-12-05/wake-mia
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/fc82038823b04771c7bdd73ea1b159f9-thumbnail.jpg" group-title="American Football",[12-06 05:00] Texas Longhorns at Georgia Bulldogs
@@ -39,14 +35,6 @@ https://taifood-blog.asia/embed/nfl/2026-12-06/hou-pit
 https://taifood-blog.asia/embed/nfl/2026-12-07/dal-sea
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/514cf8272ec290889a5ce6fd299fb9c8-thumbnail.jpg" group-title="Australian Football",[01-01 07:59] Fox Footy
 https://taifood-blog.asia/embed/247-fox-footy
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/0484991b4fa2b00731d0902286b236a1-thumbnail.jpg" group-title="Basketball",[12-05 08:00] Philadelphia 76ers vs. Atlanta Hawks
-https://taifood-blog.asia/embed/nba/2026-12-04/phi-atl
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/622628e264c593fece5afb3e417035c9-thumbnail.jpg" group-title="Basketball",[12-05 08:00] UConn Huskies at Illinois Fighting Illini
-https://taifood-blog.asia/embed/cbb/2026-12-04/conn-ill
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/9171074a38dd4234c95cb4f5cea5bbe0-thumbnail.jpg" group-title="Basketball",[12-05 08:00] Harvard Crimson at Duke Blue Devils
-https://taifood-blog.asia/embed/cbb/2026-12-04/harv-duke
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/099c013aafb0f83b764db732044e6f30-thumbnail.jpg" group-title="Basketball",[12-05 10:30] San Antonio Spurs vs. Dallas Mavericks
-https://taifood-blog.asia/embed/nba/2026-12-04/sa-dal
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/66810d9a275fc3627ea6c42a5338a011-thumbnail.jpg" group-title="Basketball",[12-05 14:30] Cairns Taipans vs. South East Melbourne Phoenix
 https://taifood-blog.asia/embed/nbl/2026-12-05/cns-pnx
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/e54113568595308d4d53de736f3fc012-thumbnail.jpg" group-title="Basketball",[12-05 16:30] Adelaide 36ers vs. Tasmania JackJumpers
@@ -79,6 +67,30 @@ https://taifood-blog.asia/embed/nba/2026-12-05/mem-por
 https://taifood-blog.asia/embed/nbl/2026-12-06/mel-bri
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/9b64abc43a54e730e461443da173b51d-thumbnail.jpg" group-title="Basketball",[12-06 12:30] Gonzaga Bulldogs at UCLA Bruins
 https://taifood-blog.asia/embed/cbb/2026-12-05/gonz-ucla
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/c508b1cb64f0e6e58b79c0cf2b15d17a-thumbnail.jpg" group-title="Basketball",[12-06 14:00] Sydney Kings vs. Perth Wildcats
+https://taifood-blog.asia/embed/nbl/2026-12-06/syd-per
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/3ebe0b0865772873a6141e9bf4158624-thumbnail.jpg" group-title="Basketball",[12-07 01:00] Vermont Catamounts at Florida Gators
+https://taifood-blog.asia/embed/cbb/2026-12-06/uvm-fla
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/6897e85df79e1e5103cbc5b62854b092-thumbnail.jpg" group-title="Basketball",[12-07 04:30] Phoenix Suns vs. Houston Rockets
+https://taifood-blog.asia/embed/nba/2026-12-06/phx-hou
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/93d76fb82e5ca59c91da40ae4110bb90-thumbnail.jpg" group-title="Basketball",[12-07 06:00] Milwaukee Bucks vs. Utah Jazz
+https://taifood-blog.asia/embed/nba/2026-12-06/mil-utah
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/3d80aa3e319ced7d6f43c3053c019f85-thumbnail.jpg" group-title="Basketball",[12-07 06:00] Kansas Jayhawks at Missouri Tigers
+https://taifood-blog.asia/embed/cbb/2026-12-06/ku-miz
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/de28f3905bf7a384f6bf5e346887335c-thumbnail.jpg" group-title="Basketball",[12-07 07:00] Orlando Magic vs. Cleveland Cavaliers
+https://taifood-blog.asia/embed/nba/2026-12-06/orl-cle
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/2700acca25b4e7e37c98f46c1a70c47c-thumbnail.jpg" group-title="Basketball",[12-07 07:00] Washington Wizards vs. New York Knicks
+https://taifood-blog.asia/embed/nba/2026-12-06/wsh-ny
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/403b868bef81f0514be559000304e9c7-thumbnail.jpg" group-title="Basketball",[12-07 08:00] LA Clippers vs. Minnesota Timberwolves
+https://taifood-blog.asia/embed/nba/2026-12-06/lac-min
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/1a1af67ddf0cb1f0d57a79d0467e9866-thumbnail.jpg" group-title="Basketball",[12-07 08:00] Los Angeles Lakers vs. Oklahoma City Thunder
+https://taifood-blog.asia/embed/nba/2026-12-06/lal-okc
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/de3d4f660b811084e0296c3f680e029b-thumbnail.jpg" group-title="Basketball",[12-07 08:00] NC State Wolfpack at Tennessee Volunteers
+https://taifood-blog.asia/embed/cbb/2026-12-06/ncsu-tenn
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/f082bb2a428e709e2ed7161090e85050-thumbnail.jpg" group-title="Basketball",[12-07 09:00] Vanderbilt Commodores at California Golden Bears
+https://taifood-blog.asia/embed/cbb/2026-12-06/van-cal
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/cb00f9175cc000e20246ca3bbbb54c04-thumbnail.jpg" group-title="Basketball",[12-07 10:00] Sacramento Kings vs. Denver Nuggets
+https://taifood-blog.asia/embed/nba/2026-12-06/sac-den
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/2e3cba2a94ae6af4b958675e73fe91e9-thumbnail.jpg" group-title="Cricket",[01-01 07:00] Willow
 https://taifood-blog.asia/embed/247-willow
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5dfe2fc8e56d59add47afb0f6e996e55-thumbnail.jpg" group-title="Cricket",[01-01 07:00] Fox Cricket
@@ -189,14 +201,30 @@ https://taifood-blog.asia/embed/seriea/2026-12-07/fio-cag
 https://taifood-blog.asia/embed/laliga/2026-12-07/sev-mcf
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg" group-title="Ice Hockey",NHL Network
 https://taifood-blog.asia/embed/nhl-network-29780
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/f3da088fb6b6195c992dd69025acd249-thumbnail.jpg" group-title="Ice Hockey",[12-05 08:00] San Jose Sharks vs. New York Islanders
-https://taifood-blog.asia/embed/nhl/2026-12-04/sj-nyi
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/8ff7f7591e356628da0b505797df7aa8-thumbnail.jpg" group-title="Ice Hockey",[12-05 09:00] Chicago Blackhawks vs. St. Louis Blues
-https://taifood-blog.asia/embed/nhl/2026-12-04/chi-stl
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/72b8e19fbcf9efab7d9465c7db6e5eea-thumbnail.jpg" group-title="Ice Hockey",[12-05 10:00] Buffalo Sabres vs. Vancouver Canucks
-https://taifood-blog.asia/embed/nhl/2026-12-04/buf-van
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5389ba522a94e95b9aec3c5b5934258c-thumbnail.jpg" group-title="Ice Hockey",[12-05 11:00] Seattle Kraken vs. Anaheim Ducks
-https://taifood-blog.asia/embed/nhl/2026-12-04/sea-ana
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/b6c3dd36c09c7849fd6634985fa9cac2-thumbnail.jpg" group-title="Ice Hockey",[12-06 02:00] Detroit Red Wings vs. Boston Bruins
+https://taifood-blog.asia/embed/nhl/2026-12-05/det-bos
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/fa968477626c24222e2a223240686b53-thumbnail.jpg" group-title="Ice Hockey",[12-06 02:00] Florida Panthers vs. Montreal Canadiens
+https://taifood-blog.asia/embed/nhl/2026-12-05/fla-mtl
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/fe47881809211ed59df3364e6dd5f4bc-thumbnail.jpg" group-title="Ice Hockey",[12-06 03:00] Columbus Blue Jackets vs. Nashville Predators
+https://taifood-blog.asia/embed/nhl/2026-12-05/cbj-nsh
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/09385e0c3998f3a1f16ecc1b4efd577e-thumbnail.jpg" group-title="Ice Hockey",[12-06 04:00] New Jersey Devils vs. Pittsburgh Penguins
+https://taifood-blog.asia/embed/nhl/2026-12-05/nj-pit
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/411b6420c964e819a2ee3a09e5188a3b-thumbnail.jpg" group-title="Ice Hockey",[12-06 04:30] Washington Capitals vs. Calgary Flames
+https://taifood-blog.asia/embed/nhl/2026-12-05/wsh-cgy
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/71c01489d7e37bf0469e6b4ac4c68e21-thumbnail.jpg" group-title="Ice Hockey",[12-06 08:00] Tampa Bay Lightning vs. Ottawa Senators
+https://taifood-blog.asia/embed/nhl/2026-12-05/tb-ott
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/a98ed7ee5258653a4f1646b4d4baab82-thumbnail.jpg" group-title="Ice Hockey",[12-06 08:00] Colorado Avalanche vs. New York Rangers
+https://taifood-blog.asia/embed/nhl/2026-12-05/col-nyr
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/66a64ddae0c2c1a11086f010592a1a4e-thumbnail.jpg" group-title="Ice Hockey",[12-06 08:00] Toronto Maple Leafs vs. Carolina Hurricanes
+https://taifood-blog.asia/embed/nhl/2026-12-05/tor-car
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/577c5e8ad0e129941c53ad9f914d58bb-thumbnail.jpg" group-title="Ice Hockey",[12-06 08:00] Winnipeg Jets vs. Vegas Golden Knights
+https://taifood-blog.asia/embed/nhl/2026-12-05/wpg-vgk
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/31fb08bce1e74adbf3afbf1f9771db38-thumbnail.jpg" group-title="Ice Hockey",[12-06 09:00] Philadelphia Flyers vs. Minnesota Wild
+https://taifood-blog.asia/embed/nhl/2026-12-05/phi-min
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/d80fe457b185a66daefb326a295f5186-thumbnail.jpg" group-title="Ice Hockey",[12-06 11:00] Utah Mammoth vs. Los Angeles Kings
+https://taifood-blog.asia/embed/nhl/2026-12-05/uta-la
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/3ccad42abcde1858d4151f0d022ba105-thumbnail.jpg" group-title="Ice Hockey",[12-06 11:00] Dallas Stars vs. Vancouver Canucks
+https://taifood-blog.asia/embed/nhl/2026-12-05/dal-van
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/b34215465588fabefc5ed64051b4f8fc-thumbnail.jpg" group-title="Miscellaneous",[01-01 07:00] Kill Tony LIVE New Year's Eve 2026
 https://taifood-blog.asia/embed/kill-tony-live-new-years-eve-2026-33049
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/2a02d4884eb36e35a467275cf5a542b0-thumbnail.jpg" group-title="Motorsports",[12-05 18:30] Abu Dhabi Grand Prix - Practice 3
@@ -209,8 +237,6 @@ https://taifood-blog.asia/embed/f1/2026/united-arab-emirates/race
 https://taifood-blog.asia/embed/247-fox-league
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/cdab425a6142f35617238cfe7a753d18-thumbnail.jpg" group-title="Tennis",[01-01 08:01] Tennis Channel
 https://taifood-blog.asia/embed/tennis-channel
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/ec7810b68fc39115ce3510bcf9687a63-thumbnail.jpg" group-title="Wrestling",[12-05 09:00] WWE Friday Night Smackdown
-https://taifood-blog.asia/embed/wwe/2026-12-04
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/6e29b1bb679dd5133c85bbaadc2c4b13-thumbnail.jpg" group-title="Wrestling",[12-06 09:00] AEW Saturday Night Collision
 https://taifood-blog.asia/embed/aew/2026-12-05
 #EXTINF:-1 tvg-logo="https://thumbs.poocloud.in/southpark/preview.jpg" group-title="24/7 Streams",24/7 South Park
