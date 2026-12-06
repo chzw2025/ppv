@@ -15,6 +15,8 @@ https://abc.com/stream?uri=nfl/2026-12-06/gb-no
 https://abc.com/stream?uri=nfl/2026-12-06/sf-nyg
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/2ae42616d5905d59fa994ba0f17b138c-thumbnail.jpg" group-title="American Football",[12-07 02:00] Los Angeles Chargers at Tampa Bay Buccaneers
 https://abc.com/stream?uri=nfl/2026-12-06/lac-tb
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/a66bbcaa04317bdc032f473fdc8c9add-thumbnail.jpg" group-title="American Football",[12-07 02:00] NFL RedZone
+https://abc.com/stream?uri=nfl-redzone-33427
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/b2b9b181865bc00e4f7f68452826c6f6-thumbnail.jpg" group-title="American Football",[12-07 05:05] Miami Dolphins at Denver Broncos
 https://abc.com/stream?uri=nfl/2026-12-06/mia-den
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/111cc6cfb650bab2c485a837fed9a22e-thumbnail.jpg" group-title="American Football",[12-07 05:05] Philadelphia Eagles at Arizona Cardinals
@@ -29,8 +31,6 @@ https://abc.com/stream?uri=nfl/2026-12-06/hou-pit
 https://abc.com/stream?uri=nfl/2026-12-07/dal-sea
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/514cf8272ec290889a5ce6fd299fb9c8-thumbnail.jpg" group-title="Australian Football",[01-01 07:59] Fox Footy
 https://abc.com/stream?uri=247-fox-footy
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/3ebe0b0865772873a6141e9bf4158624-thumbnail.jpg" group-title="Basketball",[12-07 01:00] Vermont Catamounts at Florida Gators
-https://abc.com/stream?uri=cbb/2026-12-06/uvm-fla
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/6897e85df79e1e5103cbc5b62854b092-thumbnail.jpg" group-title="Basketball",[12-07 04:30] Phoenix Suns vs. Houston Rockets
 https://abc.com/stream?uri=nba/2026-12-06/phx-hou
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/93d76fb82e5ca59c91da40ae4110bb90-thumbnail.jpg" group-title="Basketball",[12-07 06:00] Milwaukee Bucks vs. Utah Jazz
@@ -67,40 +67,6 @@ https://abc.com/stream?uri=cbb/2026-12-07/wm-miss
 https://abc.com/stream?uri=247-willow
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5dfe2fc8e56d59add47afb0f6e996e55-thumbnail.jpg" group-title="Cricket",[01-01 07:00] Fox Cricket
 https://abc.com/stream?uri=247-fox-cricket
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/4eea98ffffd1ebca0006cc3282f3b0ea-thumbnail.jpg" group-title="Football",[12-06 19:15] Heerenveen vs. SC Cambuur
-https://abc.com/stream?uri=eredivisie/2026-12-06/hee-cam
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5f86cb256d6c03567a9946bb9f5a7cc5-thumbnail.jpg" group-title="Football",[12-06 19:30] Genoa vs. Torino
-https://abc.com/stream?uri=seriea/2026-12-06/gen-tor
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/62d143162cb32f64ef3a7a32d3e4c448-thumbnail.jpg" group-title="Football",[12-06 21:00] Osasuna vs. Elche
-https://abc.com/stream?uri=laliga/2026-12-06/osa-elc
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/c794558347821583934588431288be2e-thumbnail.jpg" group-title="Football",[12-06 21:30] Ajax Amsterdam vs. FC Utrecht
-https://abc.com/stream?uri=eredivisie/2026-12-06/aja-utr
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/038fa5fedfe335c22776379075a8617b-thumbnail.jpg" group-title="Football",[12-06 21:30] Go Ahead Eagles vs. FC Twente
-https://abc.com/stream?uri=eredivisie/2026-12-06/gae-twe
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/67286dc502b5b295229d77bae58166c7-thumbnail.jpg" group-title="Football",[12-06 22:00] Everton vs. Fulham
-https://abc.com/stream?uri=pl/2026-12-06/eve-ful
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/e4c48d036032e5e3a0d32f1e8a59e7f4-thumbnail.jpg" group-title="Football",[12-06 22:00] Newcastle United vs. Sunderland
-https://abc.com/stream?uri=pl/2026-12-06/new-sun
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/c9f86946f6d7ca5411f95a912de91567-thumbnail.jpg" group-title="Football",[12-06 22:00] Lazio vs. Atalanta
-https://abc.com/stream?uri=seriea/2026-12-06/laz-ata
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/e89d9253b6d06e5482836400981022b2-thumbnail.jpg" group-title="Football",[12-06 22:00] Troyes vs. Lyon
-https://abc.com/stream?uri=ligue1/2026-12-06/try-lyon
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/6ca8941af601eb90529367d8f6cbdaa4-thumbnail.jpg" group-title="Football",[12-06 22:30] Schalke 04 vs. Borussia Dortmund
-https://abc.com/stream?uri=bundesliga/2026-12-06/s04-dor
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/43831e45d98f3b66c849afaa9cd7012b-thumbnail.jpg" group-title="Football",[12-06 23:15] Athletic Club vs. Real Madrid
-https://abc.com/stream?uri=laliga/2026-12-06/ath-rma
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/250ad548b452e1a4d0ccc7b382f9c81c-thumbnail.jpg" group-title="Football",[12-06 23:45] ADO Den Haag vs. Excelsior
-https://abc.com/stream?uri=eredivisie/2026-12-06/ado-exc
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/ef2834dc94e1befd6796a5f0b8a3d091-thumbnail.jpg" group-title="Football",[12-07 00:15] Stade Rennais vs. Brest
-https://abc.com/stream?uri=ligue1/2026-12-06/ren-bre
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/1cd6e2a53faa927b67b75c3761fd65af-thumbnail.jpg" group-title="Football",[12-07 00:30] SV Elversberg vs. VfB Stuttgart
-https://abc.com/stream?uri=bundesliga/2026-12-06/elv-vfb
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/d3a1dbf18001545c2133d62ed3029266-thumbnail.jpg" group-title="Football",[12-07 00:30] Tottenham Hotspur vs. Arsenal
-https://abc.com/stream?uri=pl/2026-12-06/tot-ars
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/f9054bf685c130edfc2e52da6cae980b-thumbnail.jpg" group-title="Football",[12-07 01:00] Juventus vs. Udinese
-https://abc.com/stream?uri=seriea/2026-12-06/juv-udi
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/8e9c3bb9a1c5a83e941600fb761aa354-thumbnail.jpg" group-title="Football",[12-07 01:30] Getafe vs. Valencia
-https://abc.com/stream?uri=laliga/2026-12-06/get-val
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/01b40f30c8197afa0f210f57aaa27012-thumbnail.jpg" group-title="Football",[12-07 03:45] AC Milan vs. Parma
 https://abc.com/stream?uri=seriea/2026-12-06/mil-par
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/1b75af9a792a6fa6a2895ce88014f1e4-thumbnail.jpg" group-title="Football",[12-07 03:45] Marseille vs. Nice
@@ -129,8 +95,6 @@ https://abc.com/stream?uri=nhl/2026-12-06/wpg-ana
 https://abc.com/stream?uri=nhl/2026-12-06/buf-sea
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/b34215465588fabefc5ed64051b4f8fc-thumbnail.jpg" group-title="Miscellaneous",[01-01 07:00] Kill Tony LIVE New Year's Eve 2026
 https://abc.com/stream?uri=kill-tony-live-new-years-eve-2026-33049
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/e975cefdb37f3bde150f03d2b195e7c3-thumbnail.jpg" group-title="Motorsports",[12-06 21:00] Abu Dhabi Grand Prix - Race
-https://abc.com/stream?uri=f1/2026/united-arab-emirates/race
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5ec4933f4ae6363e151dfe5c75ad24e3-thumbnail.jpg" group-title="Rugby",[01-01 07:59] Fox League
 https://abc.com/stream?uri=247-fox-league
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/cdab425a6142f35617238cfe7a753d18-thumbnail.jpg" group-title="Tennis",[01-01 08:01] Tennis Channel
