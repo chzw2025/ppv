@@ -1,46 +1,12 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg" group-title="American Football",NFL Network
 https://abc.com/stream2?uri=nfl-network
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/039acca570e48a5268135cf06226cd6b-thumbnail.jpg" group-title="American Football",[12-07 02:00] Detroit Lions at Atlanta Falcons
-https://abc.com/stream2?uri=nfl/2026-12-06/det-atl
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/e0f72503e8b7e7f5d9b969a200664a23-thumbnail.jpg" group-title="American Football",[12-07 02:00] Jacksonville Jaguars at Chicago Bears
-https://abc.com/stream2?uri=nfl/2026-12-06/jax-chi
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/47d146eabc4beeac6678a2c261c2f6b7-thumbnail.jpg" group-title="American Football",[12-07 02:00] Cincinnati Bengals at Cleveland Browns
-https://abc.com/stream2?uri=nfl/2026-12-06/cin-cle
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/9c57e358fa5e48e31307cb3d43de1b2a-thumbnail.jpg" group-title="American Football",[12-07 02:00] Washington Commanders at Tennessee Titans
-https://abc.com/stream2?uri=nfl/2026-12-06/wsh-ten
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/6a40966e60dad3a609f89fb6b444455d-thumbnail.jpg" group-title="American Football",[12-07 02:00] Green Bay Packers at New Orleans Saints
-https://abc.com/stream2?uri=nfl/2026-12-06/gb-no
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/a27e0556ca9a127f10bfc5b4bb2609c5-thumbnail.jpg" group-title="American Football",[12-07 02:00] San Francisco 49ers at New York Giants
-https://abc.com/stream2?uri=nfl/2026-12-06/sf-nyg
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/2ae42616d5905d59fa994ba0f17b138c-thumbnail.jpg" group-title="American Football",[12-07 02:00] Los Angeles Chargers at Tampa Bay Buccaneers
-https://abc.com/stream2?uri=nfl/2026-12-06/lac-tb
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/a66bbcaa04317bdc032f473fdc8c9add-thumbnail.jpg" group-title="American Football",[12-07 02:00] NFL RedZone
-https://abc.com/stream2?uri=nfl-redzone-33427
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/b2b9b181865bc00e4f7f68452826c6f6-thumbnail.jpg" group-title="American Football",[12-07 05:05] Miami Dolphins at Denver Broncos
-https://abc.com/stream2?uri=nfl/2026-12-06/mia-den
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/111cc6cfb650bab2c485a837fed9a22e-thumbnail.jpg" group-title="American Football",[12-07 05:05] Philadelphia Eagles at Arizona Cardinals
-https://abc.com/stream2?uri=nfl/2026-12-06/phi-ari
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/0ee969bb5c93e64f8f20ff2a1b75c0b4-thumbnail.jpg" group-title="American Football",[12-07 05:25] Carolina Panthers at Minnesota Vikings
-https://abc.com/stream2?uri=nfl/2026-12-06/car-min
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/969d72fe77e303e6481d185c40f0c886-thumbnail.jpg" group-title="American Football",[12-07 05:25] Buffalo Bills at New England Patriots
-https://abc.com/stream2?uri=nfl/2026-12-06/buf-ne
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/798f649f7957236ff0571eacb66bca48-thumbnail.jpg" group-title="American Football",[12-07 09:20] Houston Texans at Pittsburgh Steelers
 https://abc.com/stream2?uri=nfl/2026-12-06/hou-pit
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/2e07f2ca7e8a41ac55f45afcb215f596-thumbnail.jpg" group-title="American Football",[12-08 09:15] Dallas Cowboys at Seattle Seahawks
 https://abc.com/stream2?uri=nfl/2026-12-07/dal-sea
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/514cf8272ec290889a5ce6fd299fb9c8-thumbnail.jpg" group-title="Australian Football",[01-01 07:59] Fox Footy
 https://abc.com/stream2?uri=247-fox-footy
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/6897e85df79e1e5103cbc5b62854b092-thumbnail.jpg" group-title="Basketball",[12-07 04:30] Phoenix Suns vs. Houston Rockets
-https://abc.com/stream2?uri=nba/2026-12-06/phx-hou
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/93d76fb82e5ca59c91da40ae4110bb90-thumbnail.jpg" group-title="Basketball",[12-07 06:00] Milwaukee Bucks vs. Utah Jazz
-https://abc.com/stream2?uri=nba/2026-12-06/mil-utah
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/3d80aa3e319ced7d6f43c3053c019f85-thumbnail.jpg" group-title="Basketball",[12-07 06:00] Kansas Jayhawks at Missouri Tigers
-https://abc.com/stream2?uri=cbb/2026-12-06/ku-miz
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/de28f3905bf7a384f6bf5e346887335c-thumbnail.jpg" group-title="Basketball",[12-07 07:00] Orlando Magic vs. Cleveland Cavaliers
-https://abc.com/stream2?uri=nba/2026-12-06/orl-cle
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/2700acca25b4e7e37c98f46c1a70c47c-thumbnail.jpg" group-title="Basketball",[12-07 07:00] Washington Wizards vs. New York Knicks
-https://abc.com/stream2?uri=nba/2026-12-06/wsh-ny
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/403b868bef81f0514be559000304e9c7-thumbnail.jpg" group-title="Basketball",[12-07 08:00] LA Clippers vs. Minnesota Timberwolves
 https://abc.com/stream2?uri=nba/2026-12-06/lac-min
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/1a1af67ddf0cb1f0d57a79d0467e9866-thumbnail.jpg" group-title="Basketball",[12-07 08:00] Los Angeles Lakers vs. Oklahoma City Thunder
@@ -67,12 +33,6 @@ https://abc.com/stream2?uri=cbb/2026-12-07/wm-miss
 https://abc.com/stream2?uri=247-willow
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5dfe2fc8e56d59add47afb0f6e996e55-thumbnail.jpg" group-title="Cricket",[01-01 07:00] Fox Cricket
 https://abc.com/stream2?uri=247-fox-cricket
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/01b40f30c8197afa0f210f57aaa27012-thumbnail.jpg" group-title="Football",[12-07 03:45] AC Milan vs. Parma
-https://abc.com/stream2?uri=seriea/2026-12-06/mil-par
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/1b75af9a792a6fa6a2895ce88014f1e4-thumbnail.jpg" group-title="Football",[12-07 03:45] Marseille vs. Nice
-https://abc.com/stream2?uri=ligue1/2026-12-06/olm-nice
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/176b2bd2bb4d721911a734ac71d53e07-thumbnail.jpg" group-title="Football",[12-07 04:00] Atlético Madrid vs. Real Betis
-https://abc.com/stream2?uri=laliga/2026-12-06/atm-bet
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/44fe214676e46a65cede595424be2c3d-thumbnail.jpg" group-title="Football",[12-08 01:30] Venezia vs. Sassuolo
 https://abc.com/stream2?uri=seriea/2026-12-07/ven-sas
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5634eb7152dd24c941b46b56e64dd163-thumbnail.jpg" group-title="Football",[12-08 03:45] Fiorentina vs. Cagliari
@@ -81,10 +41,6 @@ https://abc.com/stream2?uri=seriea/2026-12-07/fio-cag
 https://abc.com/stream2?uri=laliga/2026-12-07/sev-mcf
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg" group-title="Ice Hockey",NHL Network
 https://abc.com/stream2?uri=nhl-network-29780
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/cb8455598f994d0678dfe558a2cbcdef-thumbnail.jpg" group-title="Ice Hockey",[12-07 04:00] San Jose Sharks vs. Pittsburgh Penguins
-https://abc.com/stream2?uri=nhl/2026-12-06/sj-pit
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/ea87a07ff86ed52ea3aac3399834d4a1-thumbnail.jpg" group-title="Ice Hockey",[12-07 06:00] Nashville Predators vs. St. Louis Blues
-https://abc.com/stream2?uri=nhl/2026-12-06/nsh-stl
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/9341429fc86d6b80bdba80c39424adf8-thumbnail.jpg" group-title="Ice Hockey",[12-07 08:00] Ottawa Senators vs. Montreal Canadiens
 https://abc.com/stream2?uri=nhl/2026-12-06/ott-mtl
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/890276ed86ba3e0aac02debc8a2f979b-thumbnail.jpg" group-title="Ice Hockey",[12-07 08:00] Edmonton Oilers vs. Chicago Blackhawks
