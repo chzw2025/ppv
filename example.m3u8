@@ -35,10 +35,6 @@ https://taifood-blog.asia/embed/nfl/2026-12-13/buf-gb
 https://taifood-blog.asia/embed/nfl/2026-12-14/pit-jax
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/514cf8272ec290889a5ce6fd299fb9c8-thumbnail.jpg" group-title="Australian Football",[01-01 07:59] Fox Footy
 https://taifood-blog.asia/embed/247-fox-footy
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/93379552c8b9f7f4311951ed299a114d-thumbnail.jpg" group-title="Basketball",[12-08 08:00] Miami Heat vs. Indiana Pacers
-https://taifood-blog.asia/embed/nba/2026-12-07/mia-ind
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/0199beef383a2e77a3ff1cfd91376373-thumbnail.jpg" group-title="Basketball",[12-08 08:00] Indiana Hoosiers at Iowa Hawkeyes
-https://taifood-blog.asia/embed/cbb/2026-12-07/iu-iowa
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/d0ebd4d9fd493a64e29c776ebf0dc216-thumbnail.jpg" group-title="Basketball",[12-08 08:30] Charlotte Hornets vs. Toronto Raptors
 https://taifood-blog.asia/embed/nba/2026-12-07/cha-tor
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/7dddadf71747cd05bbfa402029243b2e-thumbnail.jpg" group-title="Basketball",[12-08 09:00] Brooklyn Nets vs. Chicago Bulls
@@ -75,12 +71,6 @@ https://taifood-blog.asia/embed/cbb/2026-12-08/usc-usd
 https://taifood-blog.asia/embed/247-willow
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5dfe2fc8e56d59add47afb0f6e996e55-thumbnail.jpg" group-title="Cricket",[01-01 07:00] Fox Cricket
 https://taifood-blog.asia/embed/247-fox-cricket
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/44fe214676e46a65cede595424be2c3d-thumbnail.jpg" group-title="Football",[12-08 01:30] Venezia vs. Sassuolo
-https://taifood-blog.asia/embed/seriea/2026-12-07/ven-sas
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5634eb7152dd24c941b46b56e64dd163-thumbnail.jpg" group-title="Football",[12-08 03:45] Fiorentina vs. Cagliari
-https://taifood-blog.asia/embed/seriea/2026-12-07/fio-cag
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/19151fa4bd44effda1cd8c21b7bf97db-thumbnail.jpg" group-title="Football",[12-08 04:00] Sevilla vs. Málaga
-https://taifood-blog.asia/embed/laliga/2026-12-07/sev-mcf
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/c44b3ab1d67c1ef6d66ed651d6aee84c-thumbnail.jpg" group-title="Football",[12-09 01:45] Viking FK vs. Feyenoord Rotterdam
 https://taifood-blog.asia/embed/ucl/2026-12-08/vfk-fey
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/3e9b00abf295362f76e80b59d0b1027d-thumbnail.jpg" group-title="Football",[12-09 01:45] Villarreal vs. Sabah FK
@@ -305,12 +295,6 @@ https://taifood-blog.asia/embed/laliga/2026-12-14/esp-cel
 https://taifood-blog.asia/embed/pl/2026-12-14/hul-tot
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg" group-title="Ice Hockey",NHL Network
 https://taifood-blog.asia/embed/nhl-network-29780
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/429ee7bc9106440236251c9dae6a8d8a-thumbnail.jpg" group-title="Ice Hockey",[12-08 02:00] Colorado Avalanche vs. New York Islanders
-https://taifood-blog.asia/embed/nhl/2026-12-07/col-nyi
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/65211b231569eb032a2a8251897596d5-thumbnail.jpg" group-title="Ice Hockey",[12-08 08:00] Columbus Blue Jackets vs. Tampa Bay Lightning
-https://taifood-blog.asia/embed/nhl/2026-12-07/cbj-tb
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5875df6b98ee23087856c78d2ded2db3-thumbnail.jpg" group-title="Ice Hockey",[12-08 08:00] New Jersey Devils vs. New York Rangers
-https://taifood-blog.asia/embed/nhl/2026-12-07/nj-nyr
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/4af0e2108592e9decfc4762512af99f8-thumbnail.jpg" group-title="Ice Hockey",[12-08 10:00] Washington Capitals vs. Vancouver Canucks
 https://taifood-blog.asia/embed/nhl/2026-12-07/wsh-van
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/b34215465588fabefc5ed64051b4f8fc-thumbnail.jpg" group-title="Miscellaneous",[01-01 07:00] Kill Tony LIVE New Year's Eve 2026
