@@ -33,8 +33,6 @@ https://abc.com/stream2?uri=nfl/2026-12-13/buf-gb
 https://abc.com/stream2?uri=nfl/2026-12-14/pit-jax
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/514cf8272ec290889a5ce6fd299fb9c8-thumbnail.jpg" group-title="Australian Football",[01-01 07:59] Fox Footy
 https://abc.com/stream2?uri=247-fox-footy
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/c1642483f0bc8b88c09d23e16055a9b2-thumbnail.jpg" group-title="Basketball",[12-10 07:00] West Virginia Mountaineers at Pittsburgh Panthers
-https://abc.com/stream2?uri=cbb/2026-12-09/wvu-pitt
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/8a67c361b6613908e40522173c5f1181-thumbnail.jpg" group-title="Basketball",[12-10 09:30] Michigan State Spartans at Maryland Terrapins
 https://abc.com/stream2?uri=cbb/2026-12-09/msu-md
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5b03ee2c0acdcdc8756441b42284b6fa-thumbnail.jpg" group-title="Basketball",[12-10 11:00] Utah State Aggies at BYU Cougars
@@ -71,26 +69,6 @@ https://abc.com/stream2?uri=nba/2026-12-10/hou-lac
 https://abc.com/stream2?uri=247-willow
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5dfe2fc8e56d59add47afb0f6e996e55-thumbnail.jpg" group-title="Cricket",[01-01 07:00] Fox Cricket
 https://abc.com/stream2?uri=247-fox-cricket
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/f5e0c98440746db1f99f41684cf3b7cc-thumbnail.jpg" group-title="Football",[12-10 01:45] Real Betis vs. Como
-https://abc.com/stream2?uri=ucl/2026-12-09/bet-como
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/bd27e17b730f136c0b9176907aad9416-thumbnail.jpg" group-title="Football",[12-10 01:45] Slovan Bratislava vs. Shakhtar Donetsk
-https://abc.com/stream2?uri=ucl/2026-12-09/slb-shk
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/df166518fbec47c5160ad7a27aea398b-thumbnail.jpg" group-title="Football",[12-10 03:00] Rayo Vallecano vs. Athletic Club
-https://abc.com/stream2?uri=laliga/2026-12-09/ray-ath
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/3a4973e58d96b26d93d4a1e2dc3ea7b4-thumbnail.jpg" group-title="Football",[12-10 04:00] Arsenal vs. Real Madrid
-https://abc.com/stream2?uri=ucl/2026-12-09/ars-rma
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/4c30f0f4718a1fa7848c5d3a8077cc95-thumbnail.jpg" group-title="Football",[12-10 04:00] Borussia Dortmund vs. Inter Milan
-https://abc.com/stream2?uri=ucl/2026-12-09/dor-int
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/0153baa6276029199df66fe2b8336d45-thumbnail.jpg" group-title="Football",[12-10 04:00] LASK Linz vs. Fenerbahce
-https://abc.com/stream2?uri=ucl/2026-12-09/las-fen
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/bd1a73acb0309af1cfd9d92fd8e29695-thumbnail.jpg" group-title="Football",[12-10 04:00] Lens vs. Bodo/Glimt
-https://abc.com/stream2?uri=ucl/2026-12-09/rcl-bodo
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/fc8e38392837120b06bdfaa71975d2a8-thumbnail.jpg" group-title="Football",[12-10 04:00] Liverpool vs. FC Porto
-https://abc.com/stream2?uri=ucl/2026-12-09/liv-fcp
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/272f79db517610e89b21aa3064404bea-thumbnail.jpg" group-title="Football",[12-10 04:00] PSV Eindhoven vs. Atlético Madrid
-https://abc.com/stream2?uri=ucl/2026-12-09/psv-atm
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/f94705f09a69310b6c387c6aedcc588d-thumbnail.jpg" group-title="Football",[12-10 04:00] VfB Stuttgart vs. Lille
-https://abc.com/stream2?uri=ucl/2026-12-09/vfb-lill
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/ed1b405b86c2ad303b3ecde9952cacce-thumbnail.jpg" group-title="Football",[12-10 23:30] Kairat Almaty vs. Universitatea Craiova
 https://abc.com/stream2?uri=uecl/2026-12-10/kai-cra
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5c426423584da64a96bfd917858d9f26-thumbnail.jpg" group-title="Football",[12-11 01:45] Anderlecht vs. TSG Hoffenheim
@@ -277,10 +255,6 @@ https://abc.com/stream2?uri=laliga/2026-12-14/esp-cel
 https://abc.com/stream2?uri=pl/2026-12-14/hul-tot
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg" group-title="Ice Hockey",NHL Network
 https://abc.com/stream2?uri=nhl-network-29780
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/63da3f872b9a8bd4bf94a6d89a440406-thumbnail.jpg" group-title="Ice Hockey",[12-10 08:00] Detroit Red Wings vs. New Jersey Devils
-https://abc.com/stream2?uri=nhl/2026-12-09/det-nj
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/c9c5136bb6f913fb5edb8e0a6004ae94-thumbnail.jpg" group-title="Ice Hockey",[12-10 08:30] Toronto Maple Leafs vs. Dallas Stars
-https://abc.com/stream2?uri=nhl/2026-12-09/tor-dal
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/fae6966f56fa5fdf0f0d5699e2cdff44-thumbnail.jpg" group-title="Ice Hockey",[12-10 10:30] San Jose Sharks vs. Los Angeles Kings
 https://abc.com/stream2?uri=nhl/2026-12-09/sj-la
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/b34215465588fabefc5ed64051b4f8fc-thumbnail.jpg" group-title="Miscellaneous",[01-01 07:00] Kill Tony LIVE New Year's Eve 2026
@@ -289,8 +263,6 @@ https://abc.com/stream2?uri=kill-tony-live-new-years-eve-2026-33049
 https://abc.com/stream2?uri=247-fox-league
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/cdab425a6142f35617238cfe7a753d18-thumbnail.jpg" group-title="Tennis",[01-01 08:01] Tennis Channel
 https://abc.com/stream2?uri=tennis-channel
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/b406ff9100d91b9210600260350246ff-thumbnail.jpg" group-title="Wrestling",[12-10 09:00] AEW Wednesday Night Dynamite
-https://abc.com/stream2?uri=aew/2026-12-09
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/78f581ee61589a76f6bcdeb095f95c12-thumbnail.jpg" group-title="Wrestling",[12-11 10:00] TNA Impact
 https://abc.com/stream2?uri=tna/2026-12-10
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/ec7810b68fc39115ce3510bcf9687a63-thumbnail.jpg" group-title="Wrestling",[12-12 09:00] WWE Friday Night Smackdown
