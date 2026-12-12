@@ -85,18 +85,20 @@ https://abc.com/stream2?uri=nba/2026-12-12/atl-por
 https://abc.com/stream2?uri=cbb/2026-12-12/win-usu
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/69d13bf0413bec6b9cd90b4f87ff5f9f-thumbnail.jpg" group-title="Basketball",[12-13 12:00] Adelaide 36ers vs. Sydney Kings
 https://abc.com/stream2?uri=nbl/2026-12-13/adl-syd
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/07ff94f08cdbc070b983ac6c3ced953c-thumbnail.jpg" group-title="Combat Sports",[12-12 07:00] Tyson Fury vs Anthony Joshua
+https://abc.com/stream2?uri=tyson-fury-vs-anthony-joshua-33660
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/2e3cba2a94ae6af4b958675e73fe91e9-thumbnail.jpg" group-title="Cricket",[01-01 07:00] Willow
 https://abc.com/stream2?uri=247-willow
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5dfe2fc8e56d59add47afb0f6e996e55-thumbnail.jpg" group-title="Cricket",[01-01 07:00] Fox Cricket
 https://abc.com/stream2?uri=247-fox-cricket
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/da73a785d4120635d28f1489c8f8125e-thumbnail.jpg" group-title="Football",[12-12 03:30] Hamburg SV vs. Schalke 04
-https://abc.com/stream2?uri=bundesliga/2026-12-11/hsv-s04
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/66e68a978729ad3254a227e680fcffd7-thumbnail.jpg" group-title="Football",[12-12 03:45] Udinese vs. Frosinone
-https://abc.com/stream2?uri=seriea/2026-12-11/udi-fro
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/61248b8e60559507a676b6b083b45a44-thumbnail.jpg" group-title="Football",[12-12 03:45] AJ Auxerre vs. Toulouse
-https://abc.com/stream2?uri=ligue1/2026-12-11/aux-tou
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/63440840822768998d5a77727e4d6e35-thumbnail.jpg" group-title="Football",[12-12 04:00] Elche vs. Sevilla
-https://abc.com/stream2?uri=laliga/2026-12-11/elc-sev
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/74368e0a38c52d55ba97fa2f59a7e0cb-thumbnail.jpg" group-title="Darts",[12-12 20:30] World Darts Championship: D2 Aft
+https://abc.com/stream2?uri=world-darts-championship-d2-aft-33662
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/74368e0a38c52d55ba97fa2f59a7e0cb-thumbnail.jpg" group-title="Darts",[12-13 03:00] World Darts Championship: D2 Eve
+https://abc.com/stream2?uri=world-darts-championship-d2-eve-33663
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/74368e0a38c52d55ba97fa2f59a7e0cb-thumbnail.jpg" group-title="Darts",[12-13 20:30] World Darts Championship: D3 Aft
+https://abc.com/stream2?uri=world-darts-championship-d3-aft-33664
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/74368e0a38c52d55ba97fa2f59a7e0cb-thumbnail.jpg" group-title="Darts",[12-14 03:00] World Darts Championship: D3 Eve
+https://abc.com/stream2?uri=world-darts-championship-d3-eve-33665
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/379e2d7c5099bff923cc8faceb94ec01-thumbnail.jpg" group-title="Football",[12-12 21:00] Levante vs. Alavés
 https://abc.com/stream2?uri=laliga/2026-12-12/lev-ala
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/d31a677f11dcf6923399e3385eb343bf-thumbnail.jpg" group-title="Football",[12-12 22:00] Cagliari vs. Venezia
@@ -203,12 +205,6 @@ https://abc.com/stream2?uri=laliga/2026-12-14/esp-cel
 https://abc.com/stream2?uri=pl/2026-12-14/hul-tot
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg" group-title="Ice Hockey",NHL Network
 https://abc.com/stream2?uri=nhl-network-29780
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/f59afeaf48f603d5e8fce58c7e67033f-thumbnail.jpg" group-title="Ice Hockey",[12-12 08:00] New York Rangers vs. Detroit Red Wings
-https://abc.com/stream2?uri=nhl/2026-12-11/nyr-det
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/00b372ee38b2b3371e3eac741867e64b-thumbnail.jpg" group-title="Ice Hockey",[12-12 08:00] Calgary Flames vs. Philadelphia Flyers
-https://abc.com/stream2?uri=nhl/2026-12-11/cgy-phi
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/1f8d3dada391237c941fe6cb65c3fd6f-thumbnail.jpg" group-title="Ice Hockey",[12-12 08:00] New York Islanders vs. Carolina Hurricanes
-https://abc.com/stream2?uri=nhl/2026-12-11/nyi-car
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/a5b11c3f73d9fe712452bd3489f64b96-thumbnail.jpg" group-title="Ice Hockey",[12-12 11:00] Los Angeles Kings vs. San Jose Sharks
 https://abc.com/stream2?uri=nhl/2026-12-11/la-sj
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/b34215465588fabefc5ed64051b4f8fc-thumbnail.jpg" group-title="Miscellaneous",[01-01 07:00] Kill Tony LIVE New Year's Eve 2026
