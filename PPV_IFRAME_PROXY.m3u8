@@ -1,24 +1,8 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg" group-title="American Football",NFL Network
 https://abc.com/stream2?uri=nfl-network
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/d86288ddf6daade6b9c55e5ba3c3b290-thumbnail.jpg" group-title="American Football",[12-14 02:00] Kansas City Chiefs at Cincinnati Bengals
-https://abc.com/stream2?uri=nfl/2026-12-13/kc-cin
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/cae44ec0a9c4a43ea9ccf3f473bc5b22-thumbnail.jpg" group-title="American Football",[12-14 02:00] Atlanta Falcons at Cleveland Browns
-https://abc.com/stream2?uri=nfl/2026-12-13/atl-cle
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/ae89c81716478dbc894f0c0696bd08bc-thumbnail.jpg" group-title="American Football",[12-14 02:00] Tennessee Titans at Detroit Lions
-https://abc.com/stream2?uri=nfl/2026-12-13/ten-det
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/1bcc93b53f692b705621e462056fb962-thumbnail.jpg" group-title="American Football",[12-14 02:00] Chicago Bears at Miami Dolphins
-https://abc.com/stream2?uri=nfl/2026-12-13/chi-mia
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/1d94cbc9a622c5798bc59ed7e6fc9389-thumbnail.jpg" group-title="American Football",[12-14 02:00] Denver Broncos at New York Jets
-https://abc.com/stream2?uri=nfl/2026-12-13/den-nyj
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/ba85c7e47ec1cf7d2a0dd1fbbf861eff-thumbnail.jpg" group-title="American Football",[12-14 02:00] Indianapolis Colts at Philadelphia Eagles
-https://abc.com/stream2?uri=nfl/2026-12-13/ind-phi
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/b89b94c09c0ad1a8013d8e8c32e023cc-thumbnail.jpg" group-title="American Football",[12-14 02:00] Houston Texans at Washington Commanders
-https://abc.com/stream2?uri=nfl/2026-12-13/hou-wsh
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/025a2d1c1cde7929af8570de9eeda1f2-thumbnail.jpg" group-title="American Football",[12-14 02:00] New Orleans Saints at Carolina Panthers
-https://abc.com/stream2?uri=nfl/2026-12-13/no-car
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/67a792b9d27d2610e3ee38ecc52372e2-thumbnail.jpg" group-title="American Football",[12-14 02:00] Tampa Bay Buccaneers at Baltimore Ravens
-https://abc.com/stream2?uri=nfl/2026-12-13/tb-bal
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/a66bbcaa04317bdc032f473fdc8c9add-thumbnail.jpg" group-title="American Football",[12-14 02:00] NFL RedZone
+https://abc.com/stream2?uri=nfl-redzone-33726
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/b2e3eac924286e9f6bdb6bb52efce992-thumbnail.jpg" group-title="American Football",[12-14 05:05] Los Angeles Chargers at Las Vegas Raiders
 https://abc.com/stream2?uri=nfl/2026-12-13/lac-lv
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/a4b6ccc78a983e919f370dadd4f29462-thumbnail.jpg" group-title="American Football",[12-14 05:25] Los Angeles Rams at San Francisco 49ers
@@ -31,18 +15,6 @@ https://abc.com/stream2?uri=nfl/2026-12-13/buf-gb
 https://abc.com/stream2?uri=nfl/2026-12-14/pit-jax
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/514cf8272ec290889a5ce6fd299fb9c8-thumbnail.jpg" group-title="Australian Football",[01-01 07:59] Fox Footy
 https://abc.com/stream2?uri=247-fox-footy
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/6cbb5e5639f8060da65bd7968e7bd06d-thumbnail.jpg" group-title="Basketball",[12-13 14:00] South East Melbourne Phoenix vs. Perth Wildcats
-https://abc.com/stream2?uri=nbl/2026-12-13/pnx-per
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/c21df2bc9536495a42a569ee6511fb6a-thumbnail.jpg" group-title="Basketball",[12-14 01:00] Western Carolina Catamounts at Virginia Cavaliers
-https://abc.com/stream2?uri=cbb/2026-12-13/wcu-uva
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/da28b70589ad4bef97ecf431d6f553bf-thumbnail.jpg" group-title="Basketball",[12-14 03:00] USC Trojans at Texas Tech Red Raiders
-https://abc.com/stream2?uri=cbb/2026-12-13/usc-ttu
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/8c4de48e4559469269c277a1aaea3417-thumbnail.jpg" group-title="Basketball",[12-14 04:00] Boston Celtics vs. Brooklyn Nets
-https://abc.com/stream2?uri=nba/2026-12-13/bos-bkn
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/0eab25a01655f50d57b8747a6594135b-thumbnail.jpg" group-title="Basketball",[12-14 04:30] Toronto Raptors vs. Oklahoma City Thunder
-https://abc.com/stream2?uri=nba/2026-12-13/tor-okc
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5d96becd46463542256a960be5fec402-thumbnail.jpg" group-title="Basketball",[12-14 04:30] LSU Tigers at Houston Cougars
-https://abc.com/stream2?uri=cbb/2026-12-13/lsu-hou
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/07012793a9b208fae9f65a88e3e536bf-thumbnail.jpg" group-title="Basketball",[12-14 06:00] Detroit Pistons vs. Indiana Pacers
 https://abc.com/stream2?uri=nba/2026-12-13/det-ind
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/c665bea25050eb39e64a6699569f766a-thumbnail.jpg" group-title="Basketball",[12-14 07:00] Houston Rockets vs. Chicago Bulls
@@ -79,58 +51,6 @@ https://abc.com/stream2?uri=nba/2026-12-14/no-lal
 https://abc.com/stream2?uri=247-willow
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5dfe2fc8e56d59add47afb0f6e996e55-thumbnail.jpg" group-title="Cricket",[01-01 07:00] Fox Cricket
 https://abc.com/stream2?uri=247-fox-cricket
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/74368e0a38c52d55ba97fa2f59a7e0cb-thumbnail.jpg" group-title="Darts",[12-13 20:30] World Darts Championship: D3 Aft
-https://abc.com/stream2?uri=world-darts-championship-d3-aft-33664
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/74368e0a38c52d55ba97fa2f59a7e0cb-thumbnail.jpg" group-title="Darts",[12-14 03:00] World Darts Championship: D3 Eve
-https://abc.com/stream2?uri=world-darts-championship-d3-eve-33665
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/978fc3a7ef1b9403b7e1ef4d6d6a0486-thumbnail.jpg" group-title="Football",[12-13 19:15] PSV Eindhoven vs. Telstar
-https://abc.com/stream2?uri=eredivisie/2026-12-13/psv-tel
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/609cc54c015db4cae2d3c3569eaedb92-thumbnail.jpg" group-title="Football",[12-13 19:30] Lazio vs. AS Roma
-https://abc.com/stream2?uri=seriea/2026-12-13/laz-roma
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/f7a619b54b1085f52bc3c83d99672df3-thumbnail.jpg" group-title="Football",[12-13 21:00] Atlético Madrid vs. Valencia
-https://abc.com/stream2?uri=laliga/2026-12-13/atm-val
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5a2d098e3dc00b3b542813bd0a7ea711-thumbnail.jpg" group-title="Football",[12-13 21:30] FC Groningen vs. Feyenoord Rotterdam
-https://abc.com/stream2?uri=eredivisie/2026-12-13/gro-fey
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/7444d1456b9278ee1d9bb98b6bddfd02-thumbnail.jpg" group-title="Football",[12-13 21:30] Willem II vs. ADO Den Haag
-https://abc.com/stream2?uri=eredivisie/2026-12-13/wil-ado
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/29f76e1e8d47f590cc4de0af2211b0fa-thumbnail.jpg" group-title="Football",[12-13 22:00] Arsenal vs. AFC Bournemouth
-https://abc.com/stream2?uri=pl/2026-12-13/ars-bou
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/681ba6081d14a7592a14a55316589a42-thumbnail.jpg" group-title="Football",[12-13 22:00] Brighton & Hove Albion vs. Everton
-https://abc.com/stream2?uri=pl/2026-12-13/bha-eve
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/16d78ea10b319455cd18bb3dcb67b6d3-thumbnail.jpg" group-title="Football",[12-13 22:00] Sunderland vs. Nottingham Forest
-https://abc.com/stream2?uri=pl/2026-12-13/sun-nfo
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/7e464f233d37aff07aaeddd65aab62dd-thumbnail.jpg" group-title="Football",[12-13 22:00] Inter Milan vs. Torino
-https://abc.com/stream2?uri=seriea/2026-12-13/int-tor
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/02637c01265bce2cbcd77aaba8b81bfd-thumbnail.jpg" group-title="Football",[12-13 22:00] Lorient vs. Lille
-https://abc.com/stream2?uri=ligue1/2026-12-13/lor-lill
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/7499240156a5e7af59c5a5f84952171f-thumbnail.jpg" group-title="Football",[12-13 22:30] Mainz vs. SC Freiburg
-https://abc.com/stream2?uri=bundesliga/2026-12-13/m05-scf
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/ac68c7bfdf57529c2ca55649b85649b5-thumbnail.jpg" group-title="Football",[12-13 23:15] Deportivo vs. Athletic Club
-https://abc.com/stream2?uri=laliga/2026-12-13/dep-ath
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/f2ac8b5ffce02796576421fe2b37cefd-thumbnail.jpg" group-title="Football",[12-13 23:45] AZ Alkmaar vs. NEC Nijmegen
-https://abc.com/stream2?uri=eredivisie/2026-12-13/az-nec
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/a4e64b8123ba3d14701788ed2306428d-thumbnail.jpg" group-title="Football",[12-14 00:15] Stade Rennais vs. AS Monaco
-https://abc.com/stream2?uri=ligue1/2026-12-13/ren-mon
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/a3462a106fb4b22bf5190558f90df100-thumbnail.jpg" group-title="Football",[12-14 00:30] TSG Hoffenheim vs. Bayern Munich
-https://abc.com/stream2?uri=bundesliga/2026-12-13/tsg-bay
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/f3bdcd0623c19c61336061cf75827b7b-thumbnail.jpg" group-title="Football",[12-14 00:30] Coventry City vs. Aston Villa
-https://abc.com/stream2?uri=pl/2026-12-13/cov-avl
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/a50c08639b4ec95bee278f6a6a8fd8c9-thumbnail.jpg" group-title="Football",[12-14 01:00] Parma vs. Fiorentina
-https://abc.com/stream2?uri=seriea/2026-12-13/par-fio
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/4f6e86b4ad4e114af9973c70221941e5-thumbnail.jpg" group-title="Football",[12-14 01:30] Real Sociedad vs. Getafe
-https://abc.com/stream2?uri=laliga/2026-12-13/rso-get
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/58a181d3ea403535e03ae407dc0d9baf-thumbnail.jpg" group-title="Football",[12-14 02:30] Werder Bremen vs. Bayer Leverkusen
-https://abc.com/stream2?uri=bundesliga/2026-12-13/svw-b04
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/b2d6d0f99d1944f64cdfa6b810a6ee3c-thumbnail.jpg" group-title="Football",[12-14 03:00] Crystal Palace vs. Manchester United
-https://abc.com/stream2?uri=pl/2026-12-13/cry-mun
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/347515c2f06e1a61236533bc265cae7e-thumbnail.jpg" group-title="Football",[12-14 03:00] Ajax Amsterdam vs. SC Cambuur
-https://abc.com/stream2?uri=eredivisie/2026-12-13/aja-cam
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/11e3450bdad5d033ba7c85f873216e1d-thumbnail.jpg" group-title="Football",[12-14 03:45] Napoli vs. AC Milan
-https://abc.com/stream2?uri=seriea/2026-12-13/nap-mil
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/ed9643cd4dca3ec98f51a2b5069ee0d7-thumbnail.jpg" group-title="Football",[12-14 03:45] Lyon vs. Marseille
-https://abc.com/stream2?uri=ligue1/2026-12-13/lyon-olm
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/859bad6460e8163505272848968d72a8-thumbnail.jpg" group-title="Football",[12-14 04:00] Real Madrid vs. Osasuna
-https://abc.com/stream2?uri=laliga/2026-12-13/rma-osa
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/8e721d267bff214165f1b84331210f8d-thumbnail.jpg" group-title="Football",[12-15 01:30] Atalanta vs. Genoa
 https://abc.com/stream2?uri=seriea/2026-12-14/ata-gen
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/f8c4a736816b30679a7e31da12f295c9-thumbnail.jpg" group-title="Football",[12-15 03:45] Juventus vs. Monza
@@ -141,8 +61,6 @@ https://abc.com/stream2?uri=laliga/2026-12-14/esp-cel
 https://abc.com/stream2?uri=pl/2026-12-14/hul-tot
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg" group-title="Ice Hockey",NHL Network
 https://abc.com/stream2?uri=nhl-network-29780
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/acd903ce59309ff77cdd85ec205a986a-thumbnail.jpg" group-title="Ice Hockey",[12-14 02:00] Boston Bruins vs. Carolina Hurricanes
-https://abc.com/stream2?uri=nhl/2026-12-13/bos-car
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/3123ea64105ce8971f2c9a28d30f92fc-thumbnail.jpg" group-title="Ice Hockey",[12-14 07:00] Columbus Blue Jackets vs. New York Rangers
 https://abc.com/stream2?uri=nhl/2026-12-13/cbj-nyr
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/3412a3e348bff2f3f7321ba40e5494bd-thumbnail.jpg" group-title="Ice Hockey",[12-14 08:00] Anaheim Ducks vs. Toronto Maple Leafs
