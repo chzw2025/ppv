@@ -107,14 +107,6 @@ https://abc.com/stream?uri=nba/2026-12-17/atl-den
 https://abc.com/stream?uri=247-willow
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5dfe2fc8e56d59add47afb0f6e996e55-thumbnail.jpg" group-title="Cricket",[01-01 07:00] Fox Cricket
 https://abc.com/stream?uri=247-fox-cricket
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/9663390f2b19b4419f86f22be294c482-thumbnail.jpg" group-title="Darts",[12-16 20:30] World Darts Championship - Day 6 Afternoon
-https://abc.com/stream?uri=world-darts-championship---day-6-afternoon-33910
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/9663390f2b19b4419f86f22be294c482-thumbnail.jpg" group-title="Darts",[12-17 03:00] World Darts Championship - Day 6 Evening
-https://abc.com/stream?uri=world-darts-championship---day-6-evening-33911
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/c7660adc4b99d964698152722452c8f4-thumbnail.jpg" group-title="Football",[12-17 03:30] Crystal Palace vs. Sunderland
-https://abc.com/stream?uri=carabao-cup/2026-12-16/cry-sun
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/924c5c1252ce09c46aa7e22c354b6f09-thumbnail.jpg" group-title="Football",[12-17 04:00] Liverpool vs. AFC Bournemouth
-https://abc.com/stream?uri=carabao-cup/2026-12-16/liv-bou
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/85b6f460cd4bc35ce9a5360ebb628ad5-thumbnail.jpg" group-title="Football",[12-18 04:00] Ajax Amsterdam vs. Getafe
 https://abc.com/stream?uri=uecl/2026-12-17/aja-get
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/2dc6ed08900f1b31bbc45ac4bce858c1-thumbnail.jpg" group-title="Football",[12-18 04:00] AS Monaco vs. Lincoln Red Imps
