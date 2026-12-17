@@ -99,10 +99,6 @@ https://abc.com/stream2?uri=247-willow
 https://abc.com/stream2?uri=247-fox-cricket
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/075d62b4d00630300ead26c08fe287e8-thumbnail.jpg" group-title="Darts",[12-11 08:00] Sky Sports Darts
 https://abc.com/stream2?uri=sky-sports-darts-33944
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/905da8a0371717924d01634d046f8049-thumbnail.jpg" group-title="Football",[12-18 02:00] Cádiz vs. Sporting Gijón
-https://abc.com/stream2?uri=copa-del-rey/2026-12-17/cad-rsg
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/b916b4e4d62ffa03e414b0c28c3e71e7-thumbnail.jpg" group-title="Football",[12-18 02:00] FC Andorra vs. Tenerife
-https://abc.com/stream2?uri=copa-del-rey/2026-12-17/and-ten
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/85b6f460cd4bc35ce9a5360ebb628ad5-thumbnail.jpg" group-title="Football",[12-18 04:00] Ajax Amsterdam vs. Getafe
 https://abc.com/stream2?uri=uecl/2026-12-17/aja-get
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/2dc6ed08900f1b31bbc45ac4bce858c1-thumbnail.jpg" group-title="Football",[12-18 04:00] AS Monaco vs. Lincoln Red Imps
