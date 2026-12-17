@@ -55,20 +55,6 @@ https://abc.com/stream2?uri=cfb/2026-12-30/lou-aub
 https://abc.com/stream2?uri=cfb/2026-12-30/psu-uk
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/514cf8272ec290889a5ce6fd299fb9c8-thumbnail.jpg" group-title="Australian Football",[01-01 07:59] Fox Footy
 https://abc.com/stream2?uri=247-fox-footy
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/c6257ffae93e9bd9c5d2744d582b51cc-thumbnail.jpg" group-title="Basketball",[12-17 08:00] Washington Wizards vs. Boston Celtics
-https://abc.com/stream2?uri=nba/2026-12-16/wsh-bos
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/57ff948c7bccfc1167dbba2a80f68af0-thumbnail.jpg" group-title="Basketball",[12-17 08:00] LA Clippers vs. Charlotte Hornets
-https://abc.com/stream2?uri=nba/2026-12-16/lac-cha
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/57a43779e86828836b553a6534cdf88b-thumbnail.jpg" group-title="Basketball",[12-17 08:00] Phoenix Suns vs. Detroit Pistons
-https://abc.com/stream2?uri=nba/2026-12-16/phx-det
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/ec2e450f27bddf9b7d75648215785581-thumbnail.jpg" group-title="Basketball",[12-17 08:00] Golden State Warriors vs. Indiana Pacers
-https://abc.com/stream2?uri=nba/2026-12-16/gs-ind
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/fde41226886cdbab00a0fd8aba58d595-thumbnail.jpg" group-title="Basketball",[12-17 08:00] Cleveland Cavaliers vs. Orlando Magic
-https://abc.com/stream2?uri=nba/2026-12-16/cle-orl
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/af435af9ce65d0b43721b0566d02f4b0-thumbnail.jpg" group-title="Basketball",[12-17 08:00] Alcorn State Braves at Miami Hurricanes
-https://abc.com/stream2?uri=cbb/2026-12-16/alcn-mia
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/69ce7d2f323eee7493c676240ae842bb-thumbnail.jpg" group-title="Basketball",[12-17 08:00] Northern Arizona Lumberjacks at West Virginia Mountaineers
-https://abc.com/stream2?uri=cbb/2026-12-16/nau-wvu
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/c8690d6bc58deab9ddc8cec59d2fd9d1-thumbnail.jpg" group-title="Basketball",[12-17 08:30] Dallas Mavericks vs. Brooklyn Nets
 https://abc.com/stream2?uri=nba/2026-12-16/dal-bkn
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/ee01cfeb3c11e68ab769bfaf18dbc26f-thumbnail.jpg" group-title="Basketball",[12-17 08:30] San Antonio Spurs vs. Toronto Raptors
