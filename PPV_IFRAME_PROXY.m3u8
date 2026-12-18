@@ -105,6 +105,8 @@ https://abc.com/stream2?uri=eredivisie/2026-12-18/tel-wil
 https://abc.com/stream2?uri=bundesliga/2026-12-18/bay-svw
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/f92ab02d0c72f637aa91cb8ed38f9f82-thumbnail.jpg" group-title="Football",[12-19 03:45] Lecce vs. Inter Milan
 https://abc.com/stream2?uri=seriea/2026-12-18/lec-int
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/03c21af69980e4bac5a71b6146d2c744-thumbnail.jpg" group-title="Football",[12-19 04:00] West Bromwich Albion vs. Sheffield United
+https://abc.com/stream2?uri=efl-championship/2026-12-18/wba-shu
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/39502cdd1a8fedd7b31079dcac72ab3e-thumbnail.jpg" group-title="Football",[12-19 10:00] Vancouver Whitecaps vs. New England Revolution
 https://abc.com/stream2?uri=mls/2026-12-18/van-ne
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/09141ba7117eca0db4164ba834856017-thumbnail.jpg" group-title="Football",[12-19 20:30] Brentford vs. Newcastle United
