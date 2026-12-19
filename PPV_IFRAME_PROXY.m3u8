@@ -1,8 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg" group-title="American Football",NFL Network
 https://abc.com/stream2?uri=nfl-network
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/16f23e63b58cf5b797169bbb5e3b6d3e-thumbnail.jpg" group-title="American Football",[12-19 03:30] Cincinnati Bearcats at Alabama Crimson Tide
-https://abc.com/stream2?uri=cfb/2026-12-18/cin-ala
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/0a7bf51f79cb264804cdf57f7ee8b6aa-thumbnail.jpg" group-title="American Football",[12-19 09:00] Indiana Hoosiers at BYU Cougars
 https://abc.com/stream2?uri=cfb/2026-12-18/iu-byu
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/cd991eccfa14fbeb7857a59c6b642efa-thumbnail.jpg" group-title="American Football",[12-20 01:00] Iowa Hawkeyes at Tennessee Volunteers
@@ -97,10 +95,6 @@ https://abc.com/stream2?uri=247-willow
 https://abc.com/stream2?uri=247-fox-cricket
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/075d62b4d00630300ead26c08fe287e8-thumbnail.jpg" group-title="Darts",[12-11 08:00] Sky Sports Darts
 https://abc.com/stream2?uri=sky-sports-darts-33944
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/f92ab02d0c72f637aa91cb8ed38f9f82-thumbnail.jpg" group-title="Football",[12-19 03:45] Lecce vs. Inter Milan
-https://abc.com/stream2?uri=seriea/2026-12-18/lec-int
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/03c21af69980e4bac5a71b6146d2c744-thumbnail.jpg" group-title="Football",[12-19 04:00] West Bromwich Albion vs. Sheffield United
-https://abc.com/stream2?uri=efl-championship/2026-12-18/wba-shu
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/39502cdd1a8fedd7b31079dcac72ab3e-thumbnail.jpg" group-title="Football",[12-19 10:00] Vancouver Whitecaps vs. New England Revolution
 https://abc.com/stream2?uri=mls/2026-12-18/van-ne
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/09141ba7117eca0db4164ba834856017-thumbnail.jpg" group-title="Football",[12-19 20:30] Brentford vs. Newcastle United
