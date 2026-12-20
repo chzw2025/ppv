@@ -117,32 +117,6 @@ https://abc.com/stream?uri=247-willow
 https://abc.com/stream?uri=247-fox-cricket
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/075d62b4d00630300ead26c08fe287e8-thumbnail.jpg" group-title="Darts",[12-11 08:00] Sky Sports Darts
 https://abc.com/stream?uri=sky-sports-darts-33944
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/00efcdc9be425f04e1d1249d861a8c2b-thumbnail.jpg" group-title="Football",[12-20 21:00] Rayo Vallecano vs. Málaga
-https://abc.com/stream?uri=laliga/2026-12-20/ray-mcf
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/bac44571ee9a31c0b0d15257e77b7ec4-thumbnail.jpg" group-title="Football",[12-20 21:30] Feyenoord Rotterdam vs. FC Twente
-https://abc.com/stream?uri=eredivisie/2026-12-20/fey-twe
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/c2e6c880b34db0acaef9547b16f6fc11-thumbnail.jpg" group-title="Football",[12-20 21:30] SC Cambuur vs. FC Groningen
-https://abc.com/stream?uri=eredivisie/2026-12-20/cam-gro
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/06f9a83bc6c2f68752fb6a99e855590b-thumbnail.jpg" group-title="Football",[12-20 22:00] Brighton & Hove Albion vs. Ipswich Town
-https://abc.com/stream?uri=pl/2026-12-20/bha-ips
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/57cd6d215cb72c11d1d39a32d68c863e-thumbnail.jpg" group-title="Football",[12-20 22:00] Nottingham Forest vs. Everton
-https://abc.com/stream?uri=pl/2026-12-20/nfo-eve
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/0c41eb5c6a81cbcd6bb0232a37079719-thumbnail.jpg" group-title="Football",[12-20 22:00] Sunderland vs. Crystal Palace
-https://abc.com/stream?uri=pl/2026-12-20/sun-cry
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/885178fffdd8eb73a2f06de231fb891b-thumbnail.jpg" group-title="Football",[12-20 22:00] Torino vs. Cagliari
-https://abc.com/stream?uri=seriea/2026-12-20/tor-cag
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/f92d86afee69a85285c8ff572cd544d0-thumbnail.jpg" group-title="Football",[12-20 22:00] Venezia vs. Monza
-https://abc.com/stream?uri=seriea/2026-12-20/ven-mon
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/02d65844f85adfd104d47e7d21cd95e0-thumbnail.jpg" group-title="Football",[12-20 22:30] SC Freiburg vs. VfB Stuttgart
-https://abc.com/stream?uri=bundesliga/2026-12-20/scf-vfb
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/87db86c75709ddbc29c1a2b4c898a34f-thumbnail.jpg" group-title="Football",[12-20 23:15] Celta Vigo vs. Atlético Madrid
-https://abc.com/stream?uri=laliga/2026-12-20/cel-atm
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5915d390a0ed9c74dc3fbc0ce4b55af2-thumbnail.jpg" group-title="Football",[12-20 23:45] Go Ahead Eagles vs. Ajax Amsterdam
-https://abc.com/stream?uri=eredivisie/2026-12-20/gae-aja
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/4f8533389cb5e878aec2cd3ee25feabb-thumbnail.jpg" group-title="Football",[12-21 00:30] 1. FC Union Berlin vs. TSG Hoffenheim
-https://abc.com/stream?uri=bundesliga/2026-12-20/fcu-tsg
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/0624187795595a2b8703131c9ac38f48-thumbnail.jpg" group-title="Football",[12-21 00:30] Arsenal vs. Manchester United
-https://abc.com/stream?uri=pl/2026-12-20/ars-mun
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/9e94620a1fa2eec0577f7050aa5b059e-thumbnail.jpg" group-title="Football",[12-21 01:00] Genoa vs. Udinese
 https://abc.com/stream?uri=seriea/2026-12-20/gen-udi
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/003dd6164e2fe1bea7cc4071ee53ef76-thumbnail.jpg" group-title="Football",[12-21 01:30] Alavés vs. Elche
@@ -163,8 +137,6 @@ https://abc.com/stream?uri=laliga/2026-12-21/ath-bet
 https://abc.com/stream?uri=pl/2026-12-21/che-avl
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg" group-title="Ice Hockey",NHL Network
 https://abc.com/stream?uri=nhl-network-29780
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/456ac12af6fc8f3e6cb2b5f64926f6aa-thumbnail.jpg" group-title="Ice Hockey",[12-20 21:00] Chicago Blackhawks vs. Ottawa Senators
-https://abc.com/stream?uri=nhl/2026-12-20/chi-ott
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/2f028211506561a0110de3805c435781-thumbnail.jpg" group-title="Ice Hockey",[12-21 02:00] Philadelphia Flyers vs. Boston Bruins
 https://abc.com/stream?uri=nhl/2026-12-20/phi-bos
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/36e040f7d692ec02f77aa076e5c72e51-thumbnail.jpg" group-title="Ice Hockey",[12-21 06:00] Tampa Bay Lightning vs. Detroit Red Wings
