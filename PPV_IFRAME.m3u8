@@ -1,10 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg" group-title="American Football",NFL Network
 https://abc.com/stream?uri=nfl-network
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/845ac66c6ec6f570c14e3013bd33ac10-thumbnail.jpg" group-title="American Football",[12-20 04:30] Boise State Broncos at Texas Longhorns
-https://abc.com/stream?uri=cfb/2026-12-19/bois-tex
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/af98fdb1c6ef693f0201a210e4d8b3ea-thumbnail.jpg" group-title="American Football",[12-20 06:00] Seattle Seahawks at Philadelphia Eagles
-https://abc.com/stream?uri=nfl/2026-12-19/sea-phi
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/c7b3e83512563e239c0db8eb2b4dc9a9-thumbnail.jpg" group-title="American Football",[12-20 08:30] Texas Tech Red Raiders at Miami Hurricanes
 https://abc.com/stream?uri=cfb/2026-12-19/ttu-mia
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/63579771a9d888939f744a75f7814965-thumbnail.jpg" group-title="American Football",[12-20 09:20] Chicago Bears at Buffalo Bills
@@ -47,16 +43,6 @@ https://abc.com/stream?uri=cfb/2026-12-30/lou-aub
 https://abc.com/stream?uri=cfb/2026-12-30/psu-uk
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/514cf8272ec290889a5ce6fd299fb9c8-thumbnail.jpg" group-title="Australian Football",[01-01 07:59] Fox Footy
 https://abc.com/stream?uri=247-fox-footy
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/98ebe6874b95d75a10913073fc736166-thumbnail.jpg" group-title="Basketball",[12-20 04:45] West Virginia Mountaineers at Wake Forest Demon Deacons
-https://abc.com/stream?uri=cbb/2026-12-19/wvu-wake
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/09f774942661f3bc29584e7c39e2385e-thumbnail.jpg" group-title="Basketball",[12-20 05:30] Quinnipiac Bobcats at UCLA Bruins
-https://abc.com/stream?uri=cbb/2026-12-19/quin-ucla
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/046848f6ea5b614131955c7be0322c02-thumbnail.jpg" group-title="Basketball",[12-20 05:30] Jacksonville Dolphins at USC Trojans
-https://abc.com/stream?uri=cbb/2026-12-19/jax-usc
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/bee37168ca3c8bf922a119589c268170-thumbnail.jpg" group-title="Basketball",[12-20 06:00] Gonzaga Bulldogs at Michigan State Spartans
-https://abc.com/stream?uri=cbb/2026-12-19/gonz-msu
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/4beac846b0060972191bd4a6cfc4ee5f-thumbnail.jpg" group-title="Basketball",[12-20 07:00] Portland Trail Blazers vs. Charlotte Hornets
-https://abc.com/stream?uri=nba/2026-12-19/por-cha
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/40390f6ef9aefa26c77a13ca019702d6-thumbnail.jpg" group-title="Basketball",[12-20 07:30] Arkansas Razorbacks at Arizona Wildcats
 https://abc.com/stream?uri=cbb/2026-12-19/ark-ariz
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/779cc5952886b26556e0a3ffbf76c92e-thumbnail.jpg" group-title="Basketball",[12-20 08:00] Orlando Magic vs. Atlanta Hawks
@@ -107,8 +93,6 @@ https://abc.com/stream?uri=nba/2026-12-20/det-bos
 https://abc.com/stream?uri=nba/2026-12-20/gs-mil
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/7dc510fbb09d104ee09a8c4778ac475a-thumbnail.jpg" group-title="Basketball",[12-21 11:00] Indiana Pacers vs. LA Clippers
 https://abc.com/stream?uri=nba/2026-12-20/ind-lac
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/ff7354f153dfafc4b05727c3f04fe177-thumbnail.jpg" group-title="Combat Sports",[12-20 00:00] PFL Lyon
-https://abc.com/stream?uri=pfl-lyon-34009
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/2e3cba2a94ae6af4b958675e73fe91e9-thumbnail.jpg" group-title="Cricket",[01-01 07:00] Willow
 https://abc.com/stream?uri=247-willow
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5dfe2fc8e56d59add47afb0f6e996e55-thumbnail.jpg" group-title="Cricket",[01-01 07:00] Fox Cricket
