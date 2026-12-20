@@ -1,22 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg" group-title="American Football",NFL Network
 https://streamer.st/embed/nfl-network
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/d229836560241db5356737c8aa0aacd7-thumbnail.jpg" group-title="American Football",[12-21 02:00] Miami Dolphins at Green Bay Packers
-https://streamer.st/embed/nfl/2026-12-20/mia-gb
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/e2c6ba17992ee931dc908e7963495fe4-thumbnail.jpg" group-title="American Football",[12-21 02:00] Indianapolis Colts at Tennessee Titans
-https://streamer.st/embed/nfl/2026-12-20/ind-ten
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/806d811d96451ddb60ee383a3a749dad-thumbnail.jpg" group-title="American Football",[12-21 02:00] Cleveland Browns at New York Giants
-https://streamer.st/embed/nfl/2026-12-20/cle-nyg
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/6655334f6fb53c14fdce01e19def30c7-thumbnail.jpg" group-title="American Football",[12-21 02:00] Baltimore Ravens at Pittsburgh Steelers
-https://streamer.st/embed/nfl/2026-12-20/bal-pit
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/e1638b7d0bd0712391418ee8082936a8-thumbnail.jpg" group-title="American Football",[12-21 02:00] New Orleans Saints at Tampa Bay Buccaneers
-https://streamer.st/embed/nfl/2026-12-20/no-tb
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/d8af9383f16d28c744f2f1977aea7d75-thumbnail.jpg" group-title="American Football",[12-21 02:00] Atlanta Falcons at Washington Commanders
-https://streamer.st/embed/nfl/2026-12-20/atl-wsh
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/aff31934b71074d1caf33710ecb93a43-thumbnail.jpg" group-title="American Football",[12-21 02:00] Cincinnati Bengals at Carolina Panthers
-https://streamer.st/embed/nfl/2026-12-20/cin-car
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/266f03e5a2ad93431f9cb76b612a63e4-thumbnail.jpg" group-title="American Football",[12-21 02:00] Jacksonville Jaguars at Houston Texans
-https://streamer.st/embed/nfl/2026-12-20/jax-hou
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/a66bbcaa04317bdc032f473fdc8c9add-thumbnail.jpg" group-title="American Football",[12-21 02:00] NFL RedZone
 https://streamer.st/embed/nfl-redzone-34053
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/9ec04b97b53cbe81f3b7d86c397a30ad-thumbnail.jpg" group-title="American Football",[12-21 05:05] New York Jets at Arizona Cardinals
@@ -41,8 +25,6 @@ https://streamer.st/embed/cfb/2026-12-30/lou-aub
 https://streamer.st/embed/cfb/2026-12-30/psu-uk
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/514cf8272ec290889a5ce6fd299fb9c8-thumbnail.jpg" group-title="Australian Football",[01-01 07:59] Fox Footy
 https://streamer.st/embed/247-fox-footy
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/7ee2a88305fd4cbec1a7397c3bed7ffe-thumbnail.jpg" group-title="Basketball",[12-21 02:00] Houston Cougars at Florida State Seminoles
-https://streamer.st/embed/cbb/2026-12-20/hou-fsu
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/813e230b24c7ecf920d5cd83a8dfc8a2-thumbnail.jpg" group-title="Basketball",[12-21 04:00] Washington Wizards vs. Brooklyn Nets
 https://streamer.st/embed/nba/2026-12-20/wsh-bkn
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/e76f6b2fd9fe80ea5586e3d4b341bd5d-thumbnail.jpg" group-title="Basketball",[12-21 04:00] UConn Huskies at Virginia Cavaliers
@@ -117,28 +99,12 @@ https://streamer.st/embed/247-willow
 https://streamer.st/embed/247-fox-cricket
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/075d62b4d00630300ead26c08fe287e8-thumbnail.jpg" group-title="Darts",[12-11 08:00] Sky Sports Darts
 https://streamer.st/embed/sky-sports-darts-33944
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/9e94620a1fa2eec0577f7050aa5b059e-thumbnail.jpg" group-title="Football",[12-21 01:00] Genoa vs. Udinese
-https://streamer.st/embed/seriea/2026-12-20/gen-udi
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/003dd6164e2fe1bea7cc4071ee53ef76-thumbnail.jpg" group-title="Football",[12-21 01:30] Alavés vs. Elche
-https://streamer.st/embed/laliga/2026-12-20/ala-elc
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/7ed13c7aa566f116692a75a57f63c23b-thumbnail.jpg" group-title="Football",[12-21 01:30] Getafe vs. Levante
-https://streamer.st/embed/laliga/2026-12-20/get-lev
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/3b83912a295fd85f889517613a18ae33-thumbnail.jpg" group-title="Football",[12-21 02:30] Schalke 04 vs. Borussia Mönchengladbach
-https://streamer.st/embed/bundesliga/2026-12-20/s04-bmg
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/20b326320e779516af5902028fa2fae4-thumbnail.jpg" group-title="Football",[12-21 03:00] PSV Eindhoven vs. PEC Zwolle
-https://streamer.st/embed/eredivisie/2026-12-20/psv-pec
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/6c5a19cf9035092c3859e90df081dba3-thumbnail.jpg" group-title="Football",[12-21 03:45] Atalanta vs. Napoli
-https://streamer.st/embed/seriea/2026-12-20/ata-nap
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/ea959348b716b8871365f84b634f0a7e-thumbnail.jpg" group-title="Football",[12-21 04:00] Deportivo vs. Real Madrid
-https://streamer.st/embed/laliga/2026-12-20/dep-rma
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/3348370a5344fbb31426efac17ef3359-thumbnail.jpg" group-title="Football",[12-22 04:00] Athletic Club vs. Real Betis
 https://streamer.st/embed/laliga/2026-12-21/ath-bet
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/3457318fba83e4777ca7d507c3a63c49-thumbnail.jpg" group-title="Football",[12-22 04:00] Chelsea vs. Aston Villa
 https://streamer.st/embed/pl/2026-12-21/che-avl
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg" group-title="Ice Hockey",NHL Network
 https://streamer.st/embed/nhl-network-29780
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/2f028211506561a0110de3805c435781-thumbnail.jpg" group-title="Ice Hockey",[12-21 02:00] Philadelphia Flyers vs. Boston Bruins
-https://streamer.st/embed/nhl/2026-12-20/phi-bos
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/36e040f7d692ec02f77aa076e5c72e51-thumbnail.jpg" group-title="Ice Hockey",[12-21 06:00] Tampa Bay Lightning vs. Detroit Red Wings
 https://streamer.st/embed/nhl/2026-12-20/tb-det
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5e883015a7cc24fc984bf2bba6b00d84-thumbnail.jpg" group-title="Ice Hockey",[12-21 06:00] Dallas Stars vs. Winnipeg Jets
