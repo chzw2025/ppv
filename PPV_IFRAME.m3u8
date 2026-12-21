@@ -47,8 +47,6 @@ https://abc.com/stream?uri=cfb/2026-12-30/lou-aub
 https://abc.com/stream?uri=cfb/2026-12-30/psu-uk
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/514cf8272ec290889a5ce6fd299fb9c8-thumbnail.jpg" group-title="Australian Football",[01-01 07:59] Fox Footy
 https://abc.com/stream?uri=247-fox-footy
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/95f2b01cfea0c4808922bb9cb8471568-thumbnail.jpg" group-title="Basketball",[12-21 16:30] Tasmania JackJumpers vs. Adelaide 36ers
-https://abc.com/stream?uri=nbl/2026-12-21/tas-adl
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/d46123739e927f01c9c12ee7742bc11b-thumbnail.jpg" group-title="Basketball",[12-22 02:00] South Carolina Upstate Spartans at Miami Hurricanes
 https://abc.com/stream?uri=cbb/2026-12-21/upst-mia
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/b2522619bdc1ebb092d76db6aaf343c7-thumbnail.jpg" group-title="Basketball",[12-22 03:00] North Florida Ospreys at Texas A&M Aggies
