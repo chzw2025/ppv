@@ -43,8 +43,6 @@ https://abc.com/stream2?uri=cfb/2026-12-30/lou-aub
 https://abc.com/stream2?uri=cfb/2026-12-30/psu-uk
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/514cf8272ec290889a5ce6fd299fb9c8-thumbnail.jpg" group-title="Australian Football",[01-01 07:59] Fox Footy
 https://abc.com/stream2?uri=247-fox-footy
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/3acd432d7a6819c5ce4ea3af02c557d8-thumbnail.jpg" group-title="Basketball",[12-24 16:00] Adelaide 36ers vs. Perth Wildcats
-https://abc.com/stream2?uri=nbl/2026-12-24/adl-per
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/cb19316fbaa3626b5e3b5aec76eb0fb6-thumbnail.jpg" group-title="Basketball",[12-25 16:30] Sydney Kings vs. Illawarra Hawks
 https://abc.com/stream2?uri=nbl/2026-12-25/syd-hwk
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/3568f986a2da585dc2bfca033f8a1804-thumbnail.jpg" group-title="Basketball",[12-26 01:00] San Antonio Spurs vs. New York Knicks
