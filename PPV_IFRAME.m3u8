@@ -1,8 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg" group-title="American Football",NFL Network
 https://abc.com/stream?uri=nfl-network
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/a5363ebbe1a25308a1f95ec9dca88215-thumbnail.jpg" group-title="American Football",[12-25 09:15] Houston Texans at Philadelphia Eagles
-https://abc.com/stream?uri=nfl/2026-12-24/hou-phi
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/6174456b9262fee565c651f1b6907e8b-thumbnail.jpg" group-title="American Football",[12-26 02:00] Green Bay Packers at Chicago Bears
 https://abc.com/stream?uri=nfl/2026-12-25/gb-chi
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/9d4069f133093f989fdc89cecd7afb6b-thumbnail.jpg" group-title="American Football",[12-26 05:30] Buffalo Bills at Denver Broncos
@@ -55,6 +53,26 @@ https://abc.com/stream?uri=nba/2026-12-25/phi-lal
 https://abc.com/stream?uri=nba/2026-12-25/okc-min
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/b76f52a95342bf4ddcc2b32a1e3246f2-thumbnail.jpg" group-title="Basketball",[12-26 11:30] Denver Nuggets vs. Golden State Warriors
 https://abc.com/stream?uri=nba/2026-12-25/den-gs
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/c3ea6ecc3d8439decdce6befa78b5c47-thumbnail.jpg" group-title="Basketball",[12-26 16:30] Tasmania JackJumpers vs. South East Melbourne Phoenix
+https://abc.com/stream?uri=nbl/2026-12-26/tas-pnx
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/fc4c2b4b1cf236662a51191b2efa5f3e-thumbnail.jpg" group-title="Basketball",[12-27 02:00] Portland Trail Blazers vs. Washington Wizards
+https://abc.com/stream?uri=nba/2026-12-26/por-wsh
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/d1d7ac57f71178a1bf192fe6fca712ae-thumbnail.jpg" group-title="Basketball",[12-27 04:30] Charlotte Hornets vs. Atlanta Hawks
+https://abc.com/stream?uri=nba/2026-12-26/cha-atl
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/159d2d8a5b3fe1a9b62ce5c6c82cea18-thumbnail.jpg" group-title="Basketball",[12-27 06:00] Indiana Pacers vs. Utah Jazz
+https://abc.com/stream?uri=nba/2026-12-26/ind-utah
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/32be9e5c97cb2b98d89d77b94ff990b9-thumbnail.jpg" group-title="Basketball",[12-27 07:00] New Orleans Pelicans vs. Brooklyn Nets
+https://abc.com/stream?uri=nba/2026-12-26/no-bkn
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/f9fee9c4692cfde17ad540a9fcfce15c-thumbnail.jpg" group-title="Basketball",[12-27 08:00] Toronto Raptors vs. Orlando Magic
+https://abc.com/stream?uri=nba/2026-12-26/tor-orl
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/1114f8b36f22cd995cdc298fc56a44ec-thumbnail.jpg" group-title="Basketball",[12-27 09:00] Detroit Pistons vs. Chicago Bulls
+https://abc.com/stream?uri=nba/2026-12-26/det-chi
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/156f1677f1c27fdf743dd1397c68fffe-thumbnail.jpg" group-title="Basketball",[12-27 09:00] Phoenix Suns vs. Dallas Mavericks
+https://abc.com/stream?uri=nba/2026-12-26/phx-dal
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/ef5b12ea1db2a0d98c72c27dc814f3bd-thumbnail.jpg" group-title="Basketball",[12-27 11:30] Memphis Grizzlies vs. LA Clippers
+https://abc.com/stream?uri=nba/2026-12-26/mem-lac
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/312f81f1b5c0dd8b757da99e5ac3ff8e-thumbnail.jpg" group-title="Basketball",[12-27 12:00] Illawarra Hawks vs. New Zealand Breakers
+https://abc.com/stream?uri=nbl/2026-12-27/hwk-nzl
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/2e3cba2a94ae6af4b958675e73fe91e9-thumbnail.jpg" group-title="Cricket",[01-01 07:00] Willow
 https://abc.com/stream?uri=247-willow
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5dfe2fc8e56d59add47afb0f6e996e55-thumbnail.jpg" group-title="Cricket",[01-01 07:00] Fox Cricket
@@ -103,8 +121,6 @@ https://abc.com/stream?uri=kill-tony-live-new-years-eve-2026-33049
 https://abc.com/stream?uri=247-fox-league
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/cdab425a6142f35617238cfe7a753d18-thumbnail.jpg" group-title="Tennis",[01-01 08:01] Tennis Channel
 https://abc.com/stream?uri=tennis-channel
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/78f581ee61589a76f6bcdeb095f95c12-thumbnail.jpg" group-title="Wrestling",[12-25 10:00] TNA Impact
-https://abc.com/stream?uri=tna/2026-12-24
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/ec7810b68fc39115ce3510bcf9687a63-thumbnail.jpg" group-title="Wrestling",[12-26 09:00] WWE Friday Night Smackdown
 https://abc.com/stream?uri=wwe/2026-12-25
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/6e29b1bb679dd5133c85bbaadc2c4b13-thumbnail.jpg" group-title="Wrestling",[12-27 09:00] AEW Saturday Night Collision
