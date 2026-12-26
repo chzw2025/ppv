@@ -95,18 +95,6 @@ https://abc.com/stream2?uri=darts/2026-12-28/world-championships-day-15-evening-
 https://abc.com/stream2?uri=darts/2026-12-29/world-championships-day-16-morning-session
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/dc9cc6790faa637e3154fab50f74fa8f-thumbnail.jpg" group-title="Darts",[12-30 03:00] 2026/27 World Championships | Day 16 - Evening Session
 https://abc.com/stream2?uri=darts/2026-12-29/world-championships-day-16-evening-session
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/2b09accff6a13b590562debaef956f3c-thumbnail.jpg" group-title="Football",[12-26 23:00] Everton vs. Sunderland
-https://abc.com/stream2?uri=pl/2026-12-26/eve-sun
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/509f935b3f45dbe772b323724a07cf60-thumbnail.jpg" group-title="Football",[12-26 23:00] Fulham vs. Brighton & Hove Albion
-https://abc.com/stream2?uri=pl/2026-12-26/ful-bha
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/672e16a2d683ec93aeda769d6651b384-thumbnail.jpg" group-title="Football",[12-26 23:00] Ipswich Town vs. Brentford
-https://abc.com/stream2?uri=pl/2026-12-26/ips-bre
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/f01e4566384babe0f774482ff81b366c-thumbnail.jpg" group-title="Football",[12-26 23:00] Tottenham Hotspur vs. AFC Bournemouth
-https://abc.com/stream2?uri=pl/2026-12-26/tot-bou
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/4abe12af87aa5f4b2985a6d6194888ac-thumbnail.jpg" group-title="Football",[12-26 23:00] Wolverhampton Wanderers vs. Swansea City
-https://abc.com/stream2?uri=efl-championship/2026-12-26/wol-swa
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/9e4e633734623117495f15bdc733b330-thumbnail.jpg" group-title="Football",[12-26 23:00] Lincoln City vs. West Bromwich Albion
-https://abc.com/stream2?uri=efl-championship/2026-12-26/lcn-wba
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/7531b652158f7be30ebd27cc153a97fd-thumbnail.jpg" group-title="Football",[12-27 01:30] Hull City vs. Liverpool
 https://abc.com/stream2?uri=pl/2026-12-26/hul-liv
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5b6b193c22e5a5f422d5c6d64354f46d-thumbnail.jpg" group-title="Football",[12-27 04:00] Newcastle United vs. Manchester City
