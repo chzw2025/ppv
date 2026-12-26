@@ -35,8 +35,6 @@ https://abc.com/stream2?uri=cfb/2026-12-30/lou-aub
 https://abc.com/stream2?uri=cfb/2026-12-30/psu-uk
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/514cf8272ec290889a5ce6fd299fb9c8-thumbnail.jpg" group-title="Australian Football",[01-01 07:59] Fox Footy
 https://abc.com/stream2?uri=247-fox-footy
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/c3ea6ecc3d8439decdce6befa78b5c47-thumbnail.jpg" group-title="Basketball",[12-26 16:30] Tasmania JackJumpers vs. South East Melbourne Phoenix
-https://abc.com/stream2?uri=nbl/2026-12-26/tas-pnx
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/fc4c2b4b1cf236662a51191b2efa5f3e-thumbnail.jpg" group-title="Basketball",[12-27 02:00] Portland Trail Blazers vs. Washington Wizards
 https://abc.com/stream2?uri=nba/2026-12-26/por-wsh
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/d1d7ac57f71178a1bf192fe6fca712ae-thumbnail.jpg" group-title="Basketball",[12-27 04:30] Charlotte Hornets vs. Atlanta Hawks
@@ -97,8 +95,6 @@ https://abc.com/stream2?uri=darts/2026-12-28/world-championships-day-15-evening-
 https://abc.com/stream2?uri=darts/2026-12-29/world-championships-day-16-morning-session
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/dc9cc6790faa637e3154fab50f74fa8f-thumbnail.jpg" group-title="Darts",[12-30 03:00] 2026/27 World Championships | Day 16 - Evening Session
 https://abc.com/stream2?uri=darts/2026-12-29/world-championships-day-16-evening-session
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/655bcff8c5e4c38dc53cb62635cc1373-thumbnail.jpg" group-title="Football",[12-26 20:30] Aston Villa vs. Leeds United
-https://abc.com/stream2?uri=pl/2026-12-26/avl-lee
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/2b09accff6a13b590562debaef956f3c-thumbnail.jpg" group-title="Football",[12-26 23:00] Everton vs. Sunderland
 https://abc.com/stream2?uri=pl/2026-12-26/eve-sun
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/509f935b3f45dbe772b323724a07cf60-thumbnail.jpg" group-title="Football",[12-26 23:00] Fulham vs. Brighton & Hove Albion
