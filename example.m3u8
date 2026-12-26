@@ -1,10 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg" group-title="American Football",NFL Network
 https://streamer.st/embed/nfl-network
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/6174456b9262fee565c651f1b6907e8b-thumbnail.jpg" group-title="American Football",[12-26 02:00] Green Bay Packers at Chicago Bears
-https://streamer.st/embed/nfl/2026-12-25/gb-chi
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/9d4069f133093f989fdc89cecd7afb6b-thumbnail.jpg" group-title="American Football",[12-26 05:30] Buffalo Bills at Denver Broncos
-https://streamer.st/embed/nfl/2026-12-25/buf-den
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/52855220e664739559ff86b38c86a8ba-thumbnail.jpg" group-title="American Football",[12-26 09:15] Los Angeles Rams at Seattle Seahawks
 https://streamer.st/embed/nfl/2026-12-25/lar-sea
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/0babe233c8536c70803062833677435e-thumbnail.jpg" group-title="American Football",[12-27 05:30] Cincinnati Bengals at Indianapolis Colts
@@ -41,10 +37,6 @@ https://streamer.st/embed/cfb/2026-12-30/lou-aub
 https://streamer.st/embed/cfb/2026-12-30/psu-uk
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/514cf8272ec290889a5ce6fd299fb9c8-thumbnail.jpg" group-title="Australian Football",[01-01 07:59] Fox Footy
 https://streamer.st/embed/247-fox-footy
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/b3514e0d70758e30c2b8a6817c2c7bf7-thumbnail.jpg" group-title="Basketball",[12-26 03:30] Miami Heat vs. Boston Celtics
-https://streamer.st/embed/nba/2026-12-25/mia-bos
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/03f78f159e7bc1dcc0c99ea8b19e9719-thumbnail.jpg" group-title="Basketball",[12-26 06:00] Philadelphia 76ers vs. Los Angeles Lakers
-https://streamer.st/embed/nba/2026-12-25/phi-lal
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/56a3600b6ad7b8a0a77dc000beea72ad-thumbnail.jpg" group-title="Basketball",[12-26 09:00] Oklahoma City Thunder vs. Minnesota Timberwolves
 https://streamer.st/embed/nba/2026-12-25/okc-min
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/b76f52a95342bf4ddcc2b32a1e3246f2-thumbnail.jpg" group-title="Basketball",[12-26 11:30] Denver Nuggets vs. Golden State Warriors
