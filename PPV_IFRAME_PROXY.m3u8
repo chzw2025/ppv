@@ -13,6 +13,8 @@ https://abc.com/stream2?uri=nfl/2026-12-27/ne-nyj
 https://abc.com/stream2?uri=nfl/2026-12-27/car-pit
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/d80a164a5822ecb913b2aad11413e5c4-thumbnail.jpg" group-title="American Football",[12-28 02:00] Cleveland Browns at Baltimore Ravens
 https://abc.com/stream2?uri=nfl/2026-12-27/cle-bal
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/a66bbcaa04317bdc032f473fdc8c9add-thumbnail.jpg" group-title="American Football",[12-28 02:00] NFL RedZone
+https://abc.com/stream2?uri=nfl-redzone-34268
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/033474c84801e3a536fbd06bf3846b20-thumbnail.jpg" group-title="American Football",[12-28 05:05] Tennessee Titans at Las Vegas Raiders
 https://abc.com/stream2?uri=nfl/2026-12-27/ten-lv
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/c299be7540cdd3765bea36b6dea5fcfb-thumbnail.jpg" group-title="American Football",[12-28 05:25] San Francisco 49ers at Kansas City Chiefs
@@ -77,8 +79,6 @@ https://abc.com/stream2?uri=nba/2026-12-28/min-den
 https://abc.com/stream2?uri=247-willow
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5dfe2fc8e56d59add47afb0f6e996e55-thumbnail.jpg" group-title="Cricket",[01-01 07:00] Fox Cricket
 https://abc.com/stream2?uri=247-fox-cricket
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/dc9cc6790faa637e3154fab50f74fa8f-thumbnail.jpg" group-title="Darts",[12-27 20:30] 2026/27 World Championships | Day 14 - Morning Session
-https://abc.com/stream2?uri=darts/2026-12-27/world-championships-day-14-morning-session
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/dc9cc6790faa637e3154fab50f74fa8f-thumbnail.jpg" group-title="Darts",[12-28 03:00] 2026/27 World Championships | Day 14 - Evening Session
 https://abc.com/stream2?uri=darts/2026-12-27/world-championships-day-14-evening-session
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/dc9cc6790faa637e3154fab50f74fa8f-thumbnail.jpg" group-title="Darts",[12-28 20:30] 2026/27 World Championships | Day 15 - Morning Session
@@ -89,8 +89,6 @@ https://abc.com/stream2?uri=darts/2026-12-28/world-championships-day-15-evening-
 https://abc.com/stream2?uri=darts/2026-12-29/world-championships-day-16-morning-session
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/dc9cc6790faa637e3154fab50f74fa8f-thumbnail.jpg" group-title="Darts",[12-30 03:00] 2026/27 World Championships | Day 16 - Evening Session
 https://abc.com/stream2?uri=darts/2026-12-29/world-championships-day-16-evening-session
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/ea7b05a8e10da5423eb028f21ae11881-thumbnail.jpg" group-title="Football",[12-28 00:30] Manchester United vs. Nottingham Forest
-https://abc.com/stream2?uri=pl/2026-12-27/mun-nfo
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/69813345d31496ef7db3b55725a46446-thumbnail.jpg" group-title="Football",[12-28 03:00] Crystal Palace vs. Arsenal
 https://abc.com/stream2?uri=pl/2026-12-27/cry-ars
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg" group-title="Ice Hockey",NHL Network
