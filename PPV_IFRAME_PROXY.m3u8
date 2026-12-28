@@ -129,8 +129,6 @@ https://abc.com/stream2?uri=nba/2026-12-29/hou-lal
 https://abc.com/stream2?uri=247-willow
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5dfe2fc8e56d59add47afb0f6e996e55-thumbnail.jpg" group-title="Cricket",[01-01 07:00] Fox Cricket
 https://abc.com/stream2?uri=247-fox-cricket
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/dc9cc6790faa637e3154fab50f74fa8f-thumbnail.jpg" group-title="Darts",[12-28 20:30] 2026/27 World Championships | Day 15 - Morning Session
-https://abc.com/stream2?uri=darts/2026-12-28/world-championships-day-15-morning-session
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/dc9cc6790faa637e3154fab50f74fa8f-thumbnail.jpg" group-title="Darts",[12-29 03:00] 2026/27 World Championships | Day 15 - Evening Session
 https://abc.com/stream2?uri=darts/2026-12-28/world-championships-day-15-evening-session
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/dc9cc6790faa637e3154fab50f74fa8f-thumbnail.jpg" group-title="Darts",[12-29 20:30] 2026/27 World Championships | Day 16 - Morning Session
