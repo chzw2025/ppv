@@ -1,8 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg" group-title="American Football",NFL Network
 https://abc.com/stream?uri=nfl-network
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/abc7f424325a9f82dfb824431a8451a3-thumbnail.jpg" group-title="American Football",[12-29 06:00] Duke Blue Devils at Arizona Wildcats
-https://abc.com/stream?uri=cfb/2026-12-28/duke-ariz
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/4ee64a3d91af1dbeaf677f3daeaa6ddf-thumbnail.jpg" group-title="American Football",[12-29 09:15] New York Giants at Detroit Lions
 https://abc.com/stream?uri=nfl/2026-12-28/nyg-det
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/12f8d62803b84855971f469382dfc5f3-thumbnail.jpg" group-title="American Football",[12-30 10:00] Houston Cougars at Oregon Ducks
@@ -129,8 +127,6 @@ https://abc.com/stream?uri=nba/2026-12-29/hou-lal
 https://abc.com/stream?uri=247-willow
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5dfe2fc8e56d59add47afb0f6e996e55-thumbnail.jpg" group-title="Cricket",[01-01 07:00] Fox Cricket
 https://abc.com/stream?uri=247-fox-cricket
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/dc9cc6790faa637e3154fab50f74fa8f-thumbnail.jpg" group-title="Darts",[12-29 03:00] 2026/27 World Championships | Day 15 - Evening Session
-https://abc.com/stream?uri=darts/2026-12-28/world-championships-day-15-evening-session
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/dc9cc6790faa637e3154fab50f74fa8f-thumbnail.jpg" group-title="Darts",[12-29 20:30] 2026/27 World Championships | Day 16 - Morning Session
 https://abc.com/stream?uri=darts/2026-12-29/world-championships-day-16-morning-session
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/dc9cc6790faa637e3154fab50f74fa8f-thumbnail.jpg" group-title="Darts",[12-30 03:00] 2026/27 World Championships | Day 16 - Evening Session
@@ -235,8 +231,6 @@ https://abc.com/stream?uri=laliga/2027-01-03/cel-dep
 https://abc.com/stream?uri=laliga/2027-01-04/bet-ala
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg" group-title="Ice Hockey",NHL Network
 https://abc.com/stream?uri=nhl-network-29780
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/dac4ffba5501330dc79aea61111b6e46-thumbnail.jpg" group-title="Ice Hockey",[12-29 03:00] Vegas Golden Knights vs. Minnesota Wild
-https://abc.com/stream?uri=nhl/2026-12-28/vgk-min
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5047366094ea2856ae2487678cb92ed5-thumbnail.jpg" group-title="Ice Hockey",[12-29 08:00] Detroit Red Wings vs. Buffalo Sabres
 https://abc.com/stream?uri=nhl/2026-12-28/det-buf
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5f6a5c02eca23809a1fc3f51986265a0-thumbnail.jpg" group-title="Ice Hockey",[12-29 08:00] Nashville Predators vs. Florida Panthers
