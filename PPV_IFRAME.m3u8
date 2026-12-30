@@ -63,8 +63,6 @@ https://abc.com/stream?uri=nfl/2027-01-03/den-ne
 https://abc.com/stream?uri=nfl/2027-01-04/hou-gb
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/514cf8272ec290889a5ce6fd299fb9c8-thumbnail.jpg" group-title="Australian Football",[01-01 07:59] Fox Footy
 https://abc.com/stream?uri=247-fox-footy
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/46f2773e4e2815671d6a3c76fc11ab78-thumbnail.jpg" group-title="Basketball",[12-30 16:30] Brisbane Bullets vs. Adelaide 36ers
-https://abc.com/stream?uri=nbl/2026-12-30/bri-adl
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/6b90695f50abf64e90da697975da6f0a-thumbnail.jpg" group-title="Basketball",[12-31 03:00] New Haven Chargers at Nebraska Cornhuskers
 https://abc.com/stream?uri=cbb/2026-12-30/nhvn-neb
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/4a1dab40754ae679cdfa557eea8a5faf-thumbnail.jpg" group-title="Basketball",[12-31 07:00] St. John's Red Storm at Providence Friars
@@ -113,8 +111,6 @@ https://abc.com/stream?uri=nba/2026-12-31/ny-phx
 https://abc.com/stream?uri=247-willow
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5dfe2fc8e56d59add47afb0f6e996e55-thumbnail.jpg" group-title="Cricket",[01-01 07:00] Fox Cricket
 https://abc.com/stream?uri=247-fox-cricket
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/dc9cc6790faa637e3154fab50f74fa8f-thumbnail.jpg" group-title="Darts",[12-30 20:30] 2026/27 World Championships | Day 17 - Afternoon Session
-https://abc.com/stream?uri=darts/2026-12-30/world-championships-day-17-afternoon-session
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/dc9cc6790faa637e3154fab50f74fa8f-thumbnail.jpg" group-title="Darts",[12-31 03:00] 2026/27 World Championships | Day 17 - Evening Session
 https://abc.com/stream?uri=darts/2026-12-30/world-championships-day-17-evening-session
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/dc9cc6790faa637e3154fab50f74fa8f-thumbnail.jpg" group-title="Darts",[01-01 20:30] 2026/27 World Championships | Day 18 - Afternoon Session
