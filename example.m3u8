@@ -1,8 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg" group-title="American Football",NFL Network
 https://streamer.st/embed/nfl-network
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/586b7f1762eb4c770345db9b9d5347e6-thumbnail.jpg" group-title="American Football",[12-30 06:30] Oklahoma State Cowboys at Clemson Tigers
-https://streamer.st/embed/cfb/2026-12-29/okst-clem
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/12f8d62803b84855971f469382dfc5f3-thumbnail.jpg" group-title="American Football",[12-30 10:00] Houston Cougars at Oregon Ducks
 https://streamer.st/embed/cfb/2026-12-29/hou-ore
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/957e4a4440b3ac6e49b2c07baf3d14f8-thumbnail.jpg" group-title="American Football",[12-31 00:30] Louisville Cardinals at Auburn Tigers
@@ -67,18 +65,6 @@ https://streamer.st/embed/nfl/2027-01-03/den-ne
 https://streamer.st/embed/nfl/2027-01-04/hou-gb
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/514cf8272ec290889a5ce6fd299fb9c8-thumbnail.jpg" group-title="Australian Football",[01-01 07:59] Fox Footy
 https://streamer.st/embed/247-fox-footy
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/7f4048ebc07385754c9c5411ed95d517-thumbnail.jpg" group-title="Basketball",[12-30 07:00] Long Island University Sharks at Florida Gators
-https://streamer.st/embed/cbb/2026-12-29/liu-fla
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/1846f0b93fc33d410524f704483d724b-thumbnail.jpg" group-title="Basketball",[12-30 08:00] Chicago Bulls vs. Atlanta Hawks
-https://streamer.st/embed/nba/2026-12-29/chi-atl
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/ad52638bf4ad1e67ec333813493db956-thumbnail.jpg" group-title="Basketball",[12-30 08:00] Orlando Magic vs. Charlotte Hornets
-https://streamer.st/embed/nba/2026-12-29/orl-cha
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/e08e0efc613af0f5258cffff3d4b0608-thumbnail.jpg" group-title="Basketball",[12-30 08:00] LA Clippers vs. Indiana Pacers
-https://streamer.st/embed/nba/2026-12-29/lac-ind
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/cdc3b5d11625f6962fa945e422af64fa-thumbnail.jpg" group-title="Basketball",[12-30 08:00] Seattle U Redhawks at Illinois Fighting Illini
-https://streamer.st/embed/cbb/2026-12-29/sea-ill
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/cc604a796ef24699ae761f21b676d66a-thumbnail.jpg" group-title="Basketball",[12-30 08:00] Norfolk State Spartans at Tennessee Volunteers
-https://streamer.st/embed/cbb/2026-12-29/norf-tenn
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/503db7fc00886b3953667caa94908bdd-thumbnail.jpg" group-title="Basketball",[12-30 09:00] Miami Heat vs. Dallas Mavericks
 https://streamer.st/embed/nba/2026-12-29/mia-dal
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/96ccc11c610a4d8d4ee1c9825bcf11a9-thumbnail.jpg" group-title="Basketball",[12-30 09:00] San Antonio Spurs vs. Memphis Grizzlies
@@ -133,8 +119,6 @@ https://streamer.st/embed/nba/2026-12-30/hou-gs
 https://streamer.st/embed/247-willow
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5dfe2fc8e56d59add47afb0f6e996e55-thumbnail.jpg" group-title="Cricket",[01-01 07:00] Fox Cricket
 https://streamer.st/embed/247-fox-cricket
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/dc9cc6790faa637e3154fab50f74fa8f-thumbnail.jpg" group-title="Darts",[12-30 03:00] 2026/27 World Championships | Day 16 - Evening Session
-https://streamer.st/embed/darts/2026-12-29/world-championships-day-16-evening-session
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/a97340198b872d65d0b72757f76668c1-thumbnail.jpg" group-title="Football",[12-31 03:30] Coventry City vs. Brentford
 https://streamer.st/embed/pl/2026-12-30/cov-bre
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/abf8050bf09480fca543dedfbd74702b-thumbnail.jpg" group-title="Football",[12-31 03:30] Crystal Palace vs. AFC Bournemouth
@@ -229,18 +213,6 @@ https://streamer.st/embed/laliga/2027-01-03/cel-dep
 https://streamer.st/embed/laliga/2027-01-04/bet-ala
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg" group-title="Ice Hockey",NHL Network
 https://streamer.st/embed/nhl-network-29780
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/31024ab8cef297c6e2c1c9aef2f276b3-thumbnail.jpg" group-title="Ice Hockey",[12-30 07:00] Norway vs. Canada
-https://streamer.st/embed/iihf-world-juniors/2026-12-29/nor-can
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/db2f2066c8c836743ac1b9e2b78d4e29-thumbnail.jpg" group-title="Ice Hockey",[12-30 08:00] Columbus Blue Jackets vs. Montreal Canadiens
-https://streamer.st/embed/nhl/2026-12-29/cbj-mtl
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/d564c811dc546295fc6a53f45cf51d41-thumbnail.jpg" group-title="Ice Hockey",[12-30 08:00] Dallas Stars vs. Ottawa Senators
-https://streamer.st/embed/nhl/2026-12-29/dal-ott
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/147af7d9d8439e7bbbf01f962d0b2690-thumbnail.jpg" group-title="Ice Hockey",[12-30 08:00] Nashville Predators vs. Tampa Bay Lightning
-https://streamer.st/embed/nhl/2026-12-29/nsh-tb
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/b74edf89db738d9001b337643690e2b8-thumbnail.jpg" group-title="Ice Hockey",[12-30 08:00] Detroit Red Wings vs. New York Rangers
-https://streamer.st/embed/nhl/2026-12-29/det-nyr
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/2bcb8c420ca285d9abd8d1a0d2077c8b-thumbnail.jpg" group-title="Ice Hockey",[12-30 08:00] Carolina Hurricanes vs. Pittsburgh Penguins
-https://streamer.st/embed/nhl/2026-12-29/car-pit
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/44ce1cfcafd5d4fc41ebbc7c2cd235e7-thumbnail.jpg" group-title="Ice Hockey",[12-30 09:00] Vegas Golden Knights vs. Chicago Blackhawks
 https://streamer.st/embed/nhl/2026-12-29/vgk-chi
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/99d441494f632f939f4fb008bc18da86-thumbnail.jpg" group-title="Ice Hockey",[12-30 09:00] San Jose Sharks vs. Calgary Flames
