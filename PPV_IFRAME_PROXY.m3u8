@@ -57,10 +57,6 @@ https://abc.com/stream2?uri=nfl/2027-01-03/den-ne
 https://abc.com/stream2?uri=nfl/2027-01-04/hou-gb
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/514cf8272ec290889a5ce6fd299fb9c8-thumbnail.jpg" group-title="Australian Football",[01-01 07:59] Fox Footy
 https://abc.com/stream2?uri=247-fox-footy
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/bff81452e49781df7bec11c30d346caf-thumbnail.jpg" group-title="Basketball",[12-31 14:30] Illawarra Hawks vs. South East Melbourne Phoenix
-https://abc.com/stream2?uri=nbl/2026-12-31/hwk-pnx
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/bbbc8092696c22a96adf3ba9de26f3df-thumbnail.jpg" group-title="Basketball",[12-31 16:30] Cairns Taipans vs. New Zealand Breakers
-https://abc.com/stream2?uri=nbl/2026-12-31/cns-nzl
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5cf2b5357963182641dad754e3dd5b5f-thumbnail.jpg" group-title="Basketball",[01-01 02:00] San Antonio Spurs vs. Charlotte Hornets
 https://abc.com/stream2?uri=nba/2026-12-31/sa-cha
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/2a41b9eec2d643241638af5b3c5c4897-thumbnail.jpg" group-title="Basketball",[01-01 04:00] Milwaukee Bucks vs. Atlanta Hawks
