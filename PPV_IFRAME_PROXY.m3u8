@@ -1,8 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg" group-title="American Football",NFL Network
 https://abc.com/stream2?uri=nfl-network
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/b4fe07b8dc23c9a962c7ac1d3567b55b-thumbnail.jpg" group-title="American Football",[01-01 01:00] Florida Gators at Nebraska Cornhuskers
-https://abc.com/stream2?uri=cfb/2026-12-31/fla-neb
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/de3bc5ac179040b03824d06d518b110d-thumbnail.jpg" group-title="American Football",[01-01 03:00] SMU Mustangs at UCLA Bruins
 https://abc.com/stream2?uri=cfb/2026-12-31/smu-ucla
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5124b847da3aa0ae2f227fbf7dac42d4-thumbnail.jpg" group-title="American Football",[01-01 04:45] USC Trojans at Ole Miss Rebels
@@ -57,8 +55,6 @@ https://abc.com/stream2?uri=nfl/2027-01-03/den-ne
 https://abc.com/stream2?uri=nfl/2027-01-04/hou-gb
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/514cf8272ec290889a5ce6fd299fb9c8-thumbnail.jpg" group-title="Australian Football",[01-01 07:59] Fox Footy
 https://abc.com/stream2?uri=247-fox-footy
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5cf2b5357963182641dad754e3dd5b5f-thumbnail.jpg" group-title="Basketball",[01-01 02:00] San Antonio Spurs vs. Charlotte Hornets
-https://abc.com/stream2?uri=nba/2026-12-31/sa-cha
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/2a41b9eec2d643241638af5b3c5c4897-thumbnail.jpg" group-title="Basketball",[01-01 04:00] Milwaukee Bucks vs. Atlanta Hawks
 https://abc.com/stream2?uri=nba/2026-12-31/mil-atl
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/fb13ddea00e3b31b22f2f000290d2a17-thumbnail.jpg" group-title="Basketball",[01-01 04:00] LA Clippers vs. Cleveland Cavaliers
@@ -91,8 +87,12 @@ https://abc.com/stream2?uri=nba/2027-01-01/phi-mil
 https://abc.com/stream2?uri=nba/2027-01-01/dal-hou
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/ca292f4bfa6da6f9b2e5eec2a3f329ae-thumbnail.jpg" group-title="Basketball",[01-02 10:30] Boston Celtics vs. Utah Jazz
 https://abc.com/stream2?uri=nba/2027-01-01/bos-utah
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/4154aeee74da25f3ebf49bf934309a7d-thumbnail.jpg" group-title="Combat Sports",[12-31 12:00] SUPER RIZIN.6: Nagoya’s Year-End Underdog Festival
-https://abc.com/stream2?uri=super-rizin6-nagoyas-year-end-underdog-festival-34483
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/268e6f536327b4e614ae56d331fc6b76-thumbnail.jpg" group-title="Basketball",[01-02 14:30] Illawarra Hawks vs. Cairns Taipans
+https://abc.com/stream2?uri=nbl/2027-01-02/hwk-cns
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/42d7a36ab190da9b6fb854fb7c8050ff-thumbnail.jpg" group-title="Basketball",[01-02 16:30] Adelaide 36ers vs. South East Melbourne Phoenix
+https://abc.com/stream2?uri=nbl/2027-01-02/adl-pnx
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/55fe029b9e66127b3f5a262a491548c4-thumbnail.jpg" group-title="Basketball",[01-03 12:00] New Zealand Breakers vs. Perth Wildcats
+https://abc.com/stream2?uri=nbl/2027-01-03/nzl-per
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/2e3cba2a94ae6af4b958675e73fe91e9-thumbnail.jpg" group-title="Cricket",[01-01 07:00] Willow
 https://abc.com/stream2?uri=247-willow
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5dfe2fc8e56d59add47afb0f6e996e55-thumbnail.jpg" group-title="Cricket",[01-01 07:00] Fox Cricket
@@ -195,10 +195,16 @@ https://abc.com/stream2?uri=nhl/2026-12-31/mtl-tb
 https://abc.com/stream2?uri=nhl/2026-12-31/wsh-cbj
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/e29bb13a790548f3c33b41331f44f184-thumbnail.jpg" group-title="Ice Hockey",[01-01 04:00] St. Louis Blues vs. Vegas Golden Knights
 https://abc.com/stream2?uri=nhl/2026-12-31/stl-vgk
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/c511a97d8b03afa323b7ff3105c90515-thumbnail.jpg" group-title="Ice Hockey",[01-01 04:30] Finland vs. Slovakia
+https://abc.com/stream2?uri=iihf-world-juniors/2026-12-31/fin-svk
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/1ee170eaaf03ab9ad031e8d96b861793-thumbnail.jpg" group-title="Ice Hockey",[01-01 07:00] Colorado Avalanche vs. Utah Mammoth
 https://abc.com/stream2?uri=nhl/2026-12-31/col-uta
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/cd98c91bba69f58f7457d4b13b213c80-thumbnail.jpg" group-title="Ice Hockey",[01-01 07:00] Czechia vs. Canada
+https://abc.com/stream2?uri=iihf-world-juniors/2026-12-31/cze-can
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/3da1c82f1a99c542bbe3f6b4c621eb98-thumbnail.jpg" group-title="Ice Hockey",[01-01 09:00] Winnipeg Jets vs. Calgary Flames
 https://abc.com/stream2?uri=nhl/2026-12-31/wpg-cgy
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/741c0b680e1b01abe4ff62efd68363cc-thumbnail.jpg" group-title="Ice Hockey",[01-01 09:30] United States vs. Sweden
+https://abc.com/stream2?uri=iihf-world-juniors/2026-12-31/usa-swe
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/3395a9102f3057e3432a1f79bcdc2e1f-thumbnail.jpg" group-title="Ice Hockey",[01-01 10:00] New York Rangers vs. Dallas Stars
 https://abc.com/stream2?uri=nhl/2026-12-31/nyr-dal
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/b34215465588fabefc5ed64051b4f8fc-thumbnail.jpg" group-title="Miscellaneous",[01-01 07:00] Kill Tony LIVE New Year's Eve 2026
