@@ -1,10 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg" group-title="American Football",NFL Network
 https://streamer.st/embed/nfl-network
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/957e4a4440b3ac6e49b2c07baf3d14f8-thumbnail.jpg" group-title="American Football",[12-31 00:30] Louisville Cardinals at Auburn Tigers
-https://streamer.st/embed/cfb/2026-12-30/lou-aub
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/7c0be9e7e723568483e0e3b07e438a53-thumbnail.jpg" group-title="American Football",[12-31 04:00] Penn State Nittany Lions at Kentucky Wildcats
-https://streamer.st/embed/cfb/2026-12-30/psu-uk
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/3f98a2aacaf1679246b11f2caa9f1db8-thumbnail.jpg" group-title="American Football",[12-31 08:30] Miami Hurricanes at Utah Utes
 https://streamer.st/embed/cfb/2026-12-30/mia-utah
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/b4fe07b8dc23c9a962c7ac1d3567b55b-thumbnail.jpg" group-title="American Football",[01-01 01:00] Florida Gators at Nebraska Cornhuskers
@@ -63,8 +59,6 @@ https://streamer.st/embed/nfl/2027-01-03/den-ne
 https://streamer.st/embed/nfl/2027-01-04/hou-gb
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/514cf8272ec290889a5ce6fd299fb9c8-thumbnail.jpg" group-title="Australian Football",[01-01 07:59] Fox Footy
 https://streamer.st/embed/247-fox-footy
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/6b90695f50abf64e90da697975da6f0a-thumbnail.jpg" group-title="Basketball",[12-31 03:00] New Haven Chargers at Nebraska Cornhuskers
-https://streamer.st/embed/cbb/2026-12-30/nhvn-neb
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/4a1dab40754ae679cdfa557eea8a5faf-thumbnail.jpg" group-title="Basketball",[12-31 07:00] St. John's Red Storm at Providence Friars
 https://streamer.st/embed/cbb/2026-12-30/sju-prov
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/91f0ff954a8028535526baf04e886aa5-thumbnail.jpg" group-title="Basketball",[12-31 07:00] USC Trojans at Purdue Boilermakers
@@ -107,12 +101,12 @@ https://streamer.st/embed/nba/2026-12-31/lal-no
 https://streamer.st/embed/nba/2026-12-31/mia-okc
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/60888975143fbd3598471c596f56227f-thumbnail.jpg" group-title="Basketball",[01-01 10:00] New York Knicks vs. Phoenix Suns
 https://streamer.st/embed/nba/2026-12-31/ny-phx
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/4154aeee74da25f3ebf49bf934309a7d-thumbnail.jpg" group-title="Combat Sports",[12-31 12:00] SUPER RIZIN.6: Nagoya’s Year-End Underdog Festival
+https://streamer.st/embed/super-rizin6-nagoyas-year-end-underdog-festival-34483
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/2e3cba2a94ae6af4b958675e73fe91e9-thumbnail.jpg" group-title="Cricket",[01-01 07:00] Willow
 https://streamer.st/embed/247-willow
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5dfe2fc8e56d59add47afb0f6e996e55-thumbnail.jpg" group-title="Cricket",[01-01 07:00] Fox Cricket
 https://streamer.st/embed/247-fox-cricket
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/dc9cc6790faa637e3154fab50f74fa8f-thumbnail.jpg" group-title="Darts",[12-31 03:00] 2026/27 World Championships | Day 17 - Evening Session
-https://streamer.st/embed/darts/2026-12-30/world-championships-day-17-evening-session
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/dc9cc6790faa637e3154fab50f74fa8f-thumbnail.jpg" group-title="Darts",[01-01 20:30] 2026/27 World Championships | Day 18 - Afternoon Session
 https://streamer.st/embed/darts/2027-01-01/world-championships-day-18-afternoon-session
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/dc9cc6790faa637e3154fab50f74fa8f-thumbnail.jpg" group-title="Darts",[01-02 03:00] 2026/27 World Championships | Day 18 - Evening Session
@@ -121,20 +115,6 @@ https://streamer.st/embed/darts/2027-01-01/world-championships-day-18-evening-se
 https://streamer.st/embed/darts/2027-01-02/world-championships-day-19-evening-session
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/dc9cc6790faa637e3154fab50f74fa8f-thumbnail.jpg" group-title="Darts",[01-04 03:00] 2026/27 World Championships | Day 20 - Evening Session
 https://streamer.st/embed/darts/2027-01-03/world-championships-day-20-evening-session
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/a97340198b872d65d0b72757f76668c1-thumbnail.jpg" group-title="Football",[12-31 03:30] Coventry City vs. Brentford
-https://streamer.st/embed/pl/2026-12-30/cov-bre
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/abf8050bf09480fca543dedfbd74702b-thumbnail.jpg" group-title="Football",[12-31 03:30] Crystal Palace vs. AFC Bournemouth
-https://streamer.st/embed/pl/2026-12-30/cry-bou
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/4f1dcb28db4cd3bd26d0a78048d3bfac-thumbnail.jpg" group-title="Football",[12-31 03:30] Fulham vs. Arsenal
-https://streamer.st/embed/pl/2026-12-30/ful-ars
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/ec17aae319e05e08f3e762ceaae727c0-thumbnail.jpg" group-title="Football",[12-31 03:30] Manchester United vs. Sunderland
-https://streamer.st/embed/pl/2026-12-30/mun-sun
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/dc18ded93c406d7f5db03ca0a849e7e4-thumbnail.jpg" group-title="Football",[12-31 03:30] Newcastle United vs. Nottingham Forest
-https://streamer.st/embed/pl/2026-12-30/new-nfo
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/854a0872329c7177f3a04796e278c222-thumbnail.jpg" group-title="Football",[12-31 04:15] Aston Villa vs. Liverpool
-https://streamer.st/embed/pl/2026-12-30/avl-liv
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/05bb9a07991fe152b67f8273b5846ab9-thumbnail.jpg" group-title="Football",[12-31 04:15] Ipswich Town vs. Chelsea
-https://streamer.st/embed/pl/2026-12-30/ips-che
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/d9af1da0e92b0d310cfe90170d84f344-thumbnail.jpg" group-title="Football",[01-02 04:00] Leeds United vs. Everton
 https://streamer.st/embed/pl/2027-01-01/lee-eve
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/f62b7161830d98d41494ac067340663d-thumbnail.jpg" group-title="Football",[01-02 19:30] Cagliari vs. Genoa
@@ -215,8 +195,6 @@ https://streamer.st/embed/laliga/2027-01-03/cel-dep
 https://streamer.st/embed/laliga/2027-01-04/bet-ala
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg" group-title="Ice Hockey",NHL Network
 https://streamer.st/embed/nhl-network-29780
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/251fcf2bf7fd7b315fdc33c51e4467c2-thumbnail.jpg" group-title="Ice Hockey",[12-31 05:00] Washington Capitals vs. New York Islanders
-https://streamer.st/embed/nhl/2026-12-30/wsh-nyi
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/268800077b726a02be359e2d4e94a392-thumbnail.jpg" group-title="Ice Hockey",[12-31 08:00] Buffalo Sabres vs. Florida Panthers
 https://streamer.st/embed/nhl/2026-12-30/buf-fla
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/28676ca5818d889dbe03b676dbb9e3a4-thumbnail.jpg" group-title="Ice Hockey",[12-31 08:30] Edmonton Oilers vs. Boston Bruins
