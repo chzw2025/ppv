@@ -47,8 +47,6 @@ https://abc.com/stream?uri=nfl/2027-01-03/den-ne
 https://abc.com/stream?uri=nfl/2027-01-04/hou-gb
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/514cf8272ec290889a5ce6fd299fb9c8-thumbnail.jpg" group-title="Australian Football",[01-01 07:59] Fox Footy
 https://abc.com/stream?uri=247-fox-footy
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/00e4a1fdb33e17fe50bb47b2b6ebfdfb-thumbnail.jpg" group-title="Basketball",[01-01 16:30] Tasmania JackJumpers vs. Perth Wildcats
-https://abc.com/stream?uri=nbl/2027-01-01/tas-per
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/0ffa30f331a9944aab038c9dc0534bce-thumbnail.jpg" group-title="Basketball",[01-02 05:00] Westminster (UT) Griffins at Utah State Aggies
 https://abc.com/stream?uri=cbb/2027-01-01/wuut-usu
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/ebcfd8add79614db7a7421cf8a3567d1-thumbnail.jpg" group-title="Basketball",[01-02 06:00] San Antonio Spurs vs. Washington Wizards
@@ -127,14 +125,14 @@ https://abc.com/stream?uri=nbl/2027-01-03/nzl-per
 https://abc.com/stream?uri=247-willow
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5dfe2fc8e56d59add47afb0f6e996e55-thumbnail.jpg" group-title="Cricket",[01-01 07:00] Fox Cricket
 https://abc.com/stream?uri=247-fox-cricket
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/dc9cc6790faa637e3154fab50f74fa8f-thumbnail.jpg" group-title="Darts",[01-01 20:30] 2026/27 World Championships | Day 18 - Afternoon Session
-https://abc.com/stream?uri=darts/2027-01-01/world-championships-day-18-afternoon-session
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/dc9cc6790faa637e3154fab50f74fa8f-thumbnail.jpg" group-title="Darts",[01-02 03:00] 2026/27 World Championships | Day 18 - Evening Session
 https://abc.com/stream?uri=darts/2027-01-01/world-championships-day-18-evening-session
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/dc9cc6790faa637e3154fab50f74fa8f-thumbnail.jpg" group-title="Darts",[01-03 03:00] 2026/27 World Championships | Day 19 - Evening Session
 https://abc.com/stream?uri=darts/2027-01-02/world-championships-day-19-evening-session
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/dc9cc6790faa637e3154fab50f74fa8f-thumbnail.jpg" group-title="Darts",[01-04 03:00] 2026/27 World Championships | Day 20 - Evening Session
 https://abc.com/stream?uri=darts/2027-01-03/world-championships-day-20-evening-session
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/9dae10888b36f17259922d36ccc3eeed-thumbnail.jpg" group-title="Football",[01-02 01:30] Burnley vs. Sheffield United
+https://abc.com/stream?uri=efl-championship/2027-01-01/bur-shu
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/d9af1da0e92b0d310cfe90170d84f344-thumbnail.jpg" group-title="Football",[01-02 04:00] Leeds United vs. Everton
 https://abc.com/stream?uri=pl/2027-01-01/lee-eve
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/f62b7161830d98d41494ac067340663d-thumbnail.jpg" group-title="Football",[01-02 19:30] Cagliari vs. Genoa
