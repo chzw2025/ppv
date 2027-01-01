@@ -1,10 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg" group-title="American Football",NFL Network
 https://streamer.st/embed/nfl-network
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/b354291da918994380b5e3e35898d39c-thumbnail.jpg" group-title="American Football",[01-01 08:30] Baylor Bears at Missouri Tigers
-https://streamer.st/embed/cfb/2026-12-31/bay-miz
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/ee5dfed5167389888f0b7377f86f8f69-thumbnail.jpg" group-title="American Football",[01-01 09:15] Baltimore Ravens at Cincinnati Bengals
-https://streamer.st/embed/nfl/2026-12-31/bal-cin
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/24d28c13d0036c05638047fe1b8d11c4-thumbnail.jpg" group-title="American Football",[01-02 01:00] Iowa Hawkeyes at Notre Dame Fighting Irish
 https://streamer.st/embed/cfb/2027-01-01/iowa-nd
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/f43e3b934b453ef75f19291ecf49a69b-thumbnail.jpg" group-title="American Football",[01-02 05:00] BYU Cougars at Georgia Bulldogs
@@ -51,16 +47,10 @@ https://streamer.st/embed/nfl/2027-01-03/den-ne
 https://streamer.st/embed/nfl/2027-01-04/hou-gb
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/514cf8272ec290889a5ce6fd299fb9c8-thumbnail.jpg" group-title="Australian Football",[01-01 07:59] Fox Footy
 https://streamer.st/embed/247-fox-footy
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/6c3ac49157a0751a52c7110b0f4a79bd-thumbnail.jpg" group-title="Basketball",[01-01 08:00] UConn Huskies at Butler Bulldogs
-https://streamer.st/embed/cbb/2026-12-31/conn-btlr
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/ee8c170abe547f6de54dd03fbba20ba0-thumbnail.jpg" group-title="Basketball",[01-01 09:00] Los Angeles Lakers vs. New Orleans Pelicans
-https://streamer.st/embed/nba/2026-12-31/lal-no
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/9754b3e36138c919a7cb9c182e3bb87d-thumbnail.jpg" group-title="Basketball",[01-01 09:00] Miami Heat vs. Oklahoma City Thunder
-https://streamer.st/embed/nba/2026-12-31/mia-okc
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/60888975143fbd3598471c596f56227f-thumbnail.jpg" group-title="Basketball",[01-01 10:00] New York Knicks vs. Phoenix Suns
-https://streamer.st/embed/nba/2026-12-31/ny-phx
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/00e4a1fdb33e17fe50bb47b2b6ebfdfb-thumbnail.jpg" group-title="Basketball",[01-01 16:30] Tasmania JackJumpers vs. Perth Wildcats
 https://streamer.st/embed/nbl/2027-01-01/tas-per
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/0ffa30f331a9944aab038c9dc0534bce-thumbnail.jpg" group-title="Basketball",[01-02 05:00] Westminster (UT) Griffins at Utah State Aggies
+https://streamer.st/embed/cbb/2027-01-01/wuut-usu
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/ebcfd8add79614db7a7421cf8a3567d1-thumbnail.jpg" group-title="Basketball",[01-02 06:00] San Antonio Spurs vs. Washington Wizards
 https://streamer.st/embed/nba/2027-01-01/sa-wsh
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5a1989b847f4d7a9161e93d7d94c2e6c-thumbnail.jpg" group-title="Basketball",[01-02 08:30] Orlando Magic vs. Detroit Pistons
@@ -77,6 +67,60 @@ https://streamer.st/embed/nba/2027-01-01/bos-utah
 https://streamer.st/embed/nbl/2027-01-02/hwk-cns
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/42d7a36ab190da9b6fb854fb7c8050ff-thumbnail.jpg" group-title="Basketball",[01-02 16:30] Adelaide 36ers vs. South East Melbourne Phoenix
 https://streamer.st/embed/nbl/2027-01-02/adl-pnx
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/31012e8301578d00b580f4ddb5a22ae9-thumbnail.jpg" group-title="Basketball",[01-03 01:00] Arizona Wildcats at Iowa State Cyclones
+https://streamer.st/embed/cbb/2027-01-02/ariz-isu
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/97620a31793a0e5f5177a5d4c8b6f50f-thumbnail.jpg" group-title="Basketball",[01-03 01:00] Texas Tech Red Raiders at Cincinnati Bearcats
+https://streamer.st/embed/cbb/2027-01-02/ttu-cin
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/a3f7a7908881877a32ce19e4ac7c92aa-thumbnail.jpg" group-title="Basketball",[01-03 02:00] Cleveland Cavaliers vs. Charlotte Hornets
+https://streamer.st/embed/nba/2027-01-02/cle-cha
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/624c66ff49710e788d960bcb8195980c-thumbnail.jpg" group-title="Basketball",[01-03 02:00] Georgia Bulldogs at Ole Miss Rebels
+https://streamer.st/embed/cbb/2027-01-02/uga-miss
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/ef6dfcd6b97b0c0ff9fde080005fd566-thumbnail.jpg" group-title="Basketball",[01-03 02:30] West Virginia Mountaineers at Kansas Jayhawks
+https://streamer.st/embed/cbb/2027-01-02/wvu-ku
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/345fe3aa272ce68b3f499c982172ee94-thumbnail.jpg" group-title="Basketball",[01-03 03:00] USC Trojans at Indiana Hoosiers
+https://streamer.st/embed/cbb/2027-01-02/usc-iu
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/a58a2d54365a079b28fcb8be1b606156-thumbnail.jpg" group-title="Basketball",[01-03 03:00] Miami Hurricanes at Pittsburgh Panthers
+https://streamer.st/embed/cbb/2027-01-02/mia-pitt
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/a96adaf24c5e5b497b8dfb36ddeed216-thumbnail.jpg" group-title="Basketball",[01-03 03:15] California Golden Bears at Duke Blue Devils
+https://streamer.st/embed/cbb/2027-01-02/cal-duke
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/bdf879672fbd407e0c87e777e6e64510-thumbnail.jpg" group-title="Basketball",[01-03 04:30] South Carolina Gamecocks at LSU Tigers
+https://streamer.st/embed/cbb/2027-01-02/sc-lsu
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/b2b05e430ebd85f128f40892783a0727-thumbnail.jpg" group-title="Basketball",[01-03 04:45] Michigan State Spartans at Nebraska Cornhuskers
+https://streamer.st/embed/cbb/2027-01-02/msu-neb
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/a6351e248a7ed300ad544619cc1c2cea-thumbnail.jpg" group-title="Basketball",[01-03 05:00] Kentucky Wildcats at Oklahoma Sooners
+https://streamer.st/embed/cbb/2027-01-02/uk-ou
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/87207f1512dcf76e0a5d427e913e0fd2-thumbnail.jpg" group-title="Basketball",[01-03 06:00] New York Knicks vs. Denver Nuggets
+https://streamer.st/embed/nba/2027-01-02/ny-den
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/0a376334c06aed1a15b1c160b75c16a9-thumbnail.jpg" group-title="Basketball",[01-03 07:00] Florida Gators at Texas Longhorns
+https://streamer.st/embed/cbb/2027-01-02/fla-tex
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/7466008bbbe61a97efa664c82c547870-thumbnail.jpg" group-title="Basketball",[01-03 07:00] SMU Mustangs at Virginia Cavaliers
+https://streamer.st/embed/cbb/2027-01-02/smu-uva
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/cc7223ccbfe59ce0010e7bfd6c724325-thumbnail.jpg" group-title="Basketball",[01-03 07:00] UCLA Bruins at Maryland Terrapins
+https://streamer.st/embed/cbb/2027-01-02/ucla-md
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/f0c0b35ddaa1aa961adb05593336956d-thumbnail.jpg" group-title="Basketball",[01-03 08:00] Minnesota Timberwolves vs. Indiana Pacers
+https://streamer.st/embed/nba/2027-01-02/min-ind
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/dfff35a2a7f6e37d7f6347ca914df8cd-thumbnail.jpg" group-title="Basketball",[01-03 08:00] Miami Heat vs. New Orleans Pelicans
+https://streamer.st/embed/nba/2027-01-02/mia-no
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/25be88ffdb612813db912ed80468ce5b-thumbnail.jpg" group-title="Basketball",[01-03 08:30] Dallas Mavericks vs. Atlanta Hawks
+https://streamer.st/embed/nba/2027-01-02/dal-atl
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/c15975c8e1109c525346f2f665f514bd-thumbnail.jpg" group-title="Basketball",[01-03 09:00] Los Angeles Lakers vs. Chicago Bulls
+https://streamer.st/embed/nba/2027-01-02/lal-chi
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/0afad4bdbb154cce2df710ba49a0bff6-thumbnail.jpg" group-title="Basketball",[01-03 09:00] Utah Jazz vs. Oklahoma City Thunder
+https://streamer.st/embed/nba/2027-01-02/utah-okc
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/361bb8822e5564c9ac216d455a081990-thumbnail.jpg" group-title="Basketball",[01-03 09:00] Illinois Fighting Illini at Wisconsin Badgers
+https://streamer.st/embed/cbb/2027-01-02/ill-wis
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/80910b22aff01fb466f22124c33bfe39-thumbnail.jpg" group-title="Basketball",[01-03 09:00] TCU Horned Frogs at Houston Cougars
+https://streamer.st/embed/cbb/2027-01-02/tcu-hou
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/f6b737897457ab2991f4551355515447-thumbnail.jpg" group-title="Basketball",[01-03 09:00] Vanderbilt Commodores at Tennessee Volunteers
+https://streamer.st/embed/cbb/2027-01-02/van-tenn
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/400f1305eba20b168be73963d42743c3-thumbnail.jpg" group-title="Basketball",[01-03 09:30] Brooklyn Nets vs. Golden State Warriors
+https://streamer.st/embed/nba/2027-01-02/bkn-gs
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/349477c5cbc3abb0ea724e22f69bdb4b-thumbnail.jpg" group-title="Basketball",[01-03 09:30] Auburn Tigers at Texas A&M Aggies
+https://streamer.st/embed/cbb/2027-01-02/aub-tam
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/930aa102b79e1f08504276eb74283f03-thumbnail.jpg" group-title="Basketball",[01-03 10:00] Sacramento Kings vs. Phoenix Suns
+https://streamer.st/embed/nba/2027-01-02/sac-phx
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/25d6a206ef6b452bbcdfb9b81bd43ef4-thumbnail.jpg" group-title="Basketball",[01-03 11:00] Boston Celtics vs. Portland Trail Blazers
+https://streamer.st/embed/nba/2027-01-02/bos-por
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/55fe029b9e66127b3f5a262a491548c4-thumbnail.jpg" group-title="Basketball",[01-03 12:00] New Zealand Breakers vs. Perth Wildcats
 https://streamer.st/embed/nbl/2027-01-03/nzl-per
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/2e3cba2a94ae6af4b958675e73fe91e9-thumbnail.jpg" group-title="Cricket",[01-01 07:00] Willow
@@ -171,20 +215,20 @@ https://streamer.st/embed/laliga/2027-01-03/cel-dep
 https://streamer.st/embed/laliga/2027-01-04/bet-ala
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg" group-title="Ice Hockey",NHL Network
 https://streamer.st/embed/nhl-network-29780
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/3da1c82f1a99c542bbe3f6b4c621eb98-thumbnail.jpg" group-title="Ice Hockey",[01-01 09:00] Winnipeg Jets vs. Calgary Flames
-https://streamer.st/embed/nhl/2026-12-31/wpg-cgy
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/741c0b680e1b01abe4ff62efd68363cc-thumbnail.jpg" group-title="Ice Hockey",[01-01 09:30] United States vs. Sweden
-https://streamer.st/embed/iihf-world-juniors/2026-12-31/usa-swe
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/3395a9102f3057e3432a1f79bcdc2e1f-thumbnail.jpg" group-title="Ice Hockey",[01-01 10:00] New York Rangers vs. Dallas Stars
-https://streamer.st/embed/nhl/2026-12-31/nyr-dal
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/b34215465588fabefc5ed64051b4f8fc-thumbnail.jpg" group-title="Miscellaneous",[01-01 08:30] Kill Tony LIVE New Year's Eve 2026
-https://streamer.st/embed/kill-tony-live-new-years-eve-2026-33049
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/e5dce8c91ed0f3fd51559eb9b79cfdbb-thumbnail.jpg" group-title="Ice Hockey",[01-02 03:00] Florida Panthers vs. Nashville Predators
+https://streamer.st/embed/nhl/2027-01-01/fla-nsh
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/dd9ea2da4789d842e8e0a66f7b26b9b9-thumbnail.jpg" group-title="Ice Hockey",[01-02 04:00] Boston Bruins vs. Chicago Blackhawks
+https://streamer.st/embed/nhl/2027-01-01/bos-chi
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/7ede86cb6cd82197ab87c1af51d66fe5-thumbnail.jpg" group-title="Ice Hockey",[01-02 05:00] New Jersey Devils vs. Anaheim Ducks
+https://streamer.st/embed/nhl/2027-01-01/nj-ana
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/18866640b1591543dc09fdeb68c54d05-thumbnail.jpg" group-title="Ice Hockey",[01-02 05:00] Philadelphia Flyers vs. San Jose Sharks
+https://streamer.st/embed/nhl/2027-01-01/phi-sj
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/c4674e95def9951303bfa6aba467b046-thumbnail.jpg" group-title="Ice Hockey",[01-02 07:00] Minnesota Wild vs. Pittsburgh Penguins
+https://streamer.st/embed/nhl/2027-01-01/min-pit
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5ec4933f4ae6363e151dfe5c75ad24e3-thumbnail.jpg" group-title="Rugby",[01-01 07:59] Fox League
 https://streamer.st/embed/247-fox-league
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/cdab425a6142f35617238cfe7a753d18-thumbnail.jpg" group-title="Tennis",[01-01 08:01] Tennis Channel
 https://streamer.st/embed/tennis-channel
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/78f581ee61589a76f6bcdeb095f95c12-thumbnail.jpg" group-title="Wrestling",[01-01 10:00] TNA Impact
-https://streamer.st/embed/tna/2026-12-31
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/ec7810b68fc39115ce3510bcf9687a63-thumbnail.jpg" group-title="Wrestling",[01-02 09:00] WWE Friday Night Smackdown
 https://streamer.st/embed/wwe/2027-01-01
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/6e29b1bb679dd5133c85bbaadc2c4b13-thumbnail.jpg" group-title="Wrestling",[01-03 09:00] AEW Saturday Night Collision
